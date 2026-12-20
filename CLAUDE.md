@@ -1,0 +1,67 @@
+# PrayerSeed daily video — runbook
+
+This repo makes one short vertical video (1080x1920, 60-90 s) a day for PrayerSeed's TikTok
+(later Instagram Reels and Facebook): an animated parable or Bible story for Christian parents,
+with word-by-word captions, a voiceover, an original soundtrack, and a PrayerSeed end card.
+
+Read `content/style.md` (how to write one) and `content/captions.md` (caption + hashtags) before writing.
+
+## Daily run (do all of it, in order, without asking questions)
+
+1. `bash setup.sh` (installs Python deps and downloads the voice model; ~1-2 min).
+2. Pick today's topic from `content/plan.json` (rules in its `_note`). Use the topic as a starting
+   point; you write the story. If fewer than 10 `todo` items remain, add 5 new ideas.
+3. Create `stories/YYYY-MM-DD-<slug>/` with:
+   - `story.json` — segments, tags, highlights, gaps, music seed (use the date as a number), sfx cues.
+     Copy the shape of the newest story in `stories/`.
+   - `scenes.js` — `window.SCENES = [...]`, one entry per scene; the last is `{ ids:['cta'], endcard:true, draw(){} }`.
+   - `caption.txt` — per `content/captions.md`.
+   Verify the verse: `python3 engine/verse.py "Book C:V"` and quote it exactly (WEB).
+4. Preview: `bash engine/make.sh stories/<dir> stills`, then **look at** `stories/<dir>/out/sheet.jpg`
+   with the Read tool. Fix anything wrong: characters cut off by the camera, overlapping props,
+   text running off screen, tags covering faces, wrong-looking poses, caption typos. Re-run until clean.
+5. Render: `bash engine/make.sh stories/<dir> video`, then look at `out/sheet_final.jpg`.
+6. Mark the plan item `done` (date + story path). Commit (`story.json`, `scenes.js`, `caption.txt`,
+   `content/plan.json`; `out/` is git-ignored) to `main` and push.
+7. Publish: `gh release create <dir-name> stories/<dir>/out/final.mp4#video.mp4 stories/<dir>/caption.txt --repo orlaryemy/prayerseed-videos --title "<date> · <title>" --notes-file stories/<dir>/caption.txt`
+8. Deliver: send the mp4 with SendUserFile (status proactive), and end with the caption text in a
+   code block so it can be copied, plus: the release link, and a reminder to add a trending sound at
+   low volume and turn on TikTok's AI-generated label.
+
+If something breaks, fix it and keep going; a late video beats no video. If the render truly fails,
+deliver the stills sheet and say what failed.
+
+## Scenes: how to draw
+
+Panel = 1080 x 1180 px (captions live below it). `draw(t, T)`: `t` = seconds since the scene
+started, `T` = absolute seconds. Timing helpers: `st(id)`, `se(id)`, `since(id)` (seconds since
+segment `id` started; negative before). Easing: `ease`, `easeOut`, `easeIn`, `back`, `clamp`, `lerp`.
+
+Camera per scene: `zoom`, `cx`, `cy` (slow push-in is automatic), or `from:{zoom,cx,cy}, to:{...}, moveDur`.
+At zoom z, the visible area is about 1080/z wide and 1180/z tall around (cx, cy): keep the action inside it.
+
+Everything is in `engine/lib.js`. Most useful:
+- People: `person({...MOM|DAD|GIRL|BOY|TODDLER|TEEN|TEEN_GIRL|GRANDMA|GRANDPA, x, y, dir, pose, ...})`
+  poses `stand|walk|run|sit|kneel|pray|standPray`; `phase: T*6` (walk) / `T*11` (run); `armF`, `armB`
+  (radians, + = forward, ~1.3 = holding out, ~2.6 = raised); `tilt`, `lean`, `sitH`, `hold(){...}`
+  (draw in hand), `chestGlow`, `closedEyes`, `alpha`, and any preset field (`body`, `hair`, `skin`, `s`).
+  Feet are at (x, y). Floor is usually y = 960-1000.
+- `bedWithChild(x, floorY, w, {child, glowA})`, `zzz(x, y, T)`
+- Sets: `wall(col, floorY, floorCol)`, `windowFrame(x,y,w,h,'day|night|dawn|dusk|rain',T,arch)`, `shelf`, `frame`,
+  `hangingLamp`, `floorLamp`, `table`, `chair`, `sofa`, `mug`, `clock`, `calendar`, `backpack`, `toyBlocks`
+- Outdoors: `daySky`, `dawnSky`, `duskSky`, `nightSky(T)`, `sun`, `moon`, `cloud`, `birds`, `rain`, `ground`,
+  `hill`, `mountains`, `pine`, `roundTree`, `fence`, `flowers`, `house`, `church`, `school`, `river`
+- Faith/brand: `bibleOpen(x, y, w, flip, glowA)`, `bibleClosed`, `lightRays`, `seedling(x, y, s, growth 0..1, T)`
+  (the PrayerSeed sprout), `leaf`, `soilSection(y, growth)` (roots cross-section), `heart`
+- UI/text: `tag(label, t)` (auto from story `tag`), `verseCard(lines, ref, t)`, `messageCard`, `speechBubble`,
+  `thoughtBubble`, `floatingChip`, `questionMark`, `worryScribble`, `inset(x, y, r, fn)`, `text(...)`
+- Primitives: `circle`, `ellipse`, `rect`, `rr`+`shape`, `poly`, `line`, `glow`, `sparkle`, `sparkles`, `at(x, y, s, fn)`, `withAlpha`
+- Colours: `BRAND.navy|navy2|gold|goldText|coral|cream|green|leaf`, `INK`, `SKIN[0..4]` (vary skin tones across videos).
+
+Story `sfx` types: `chime sparkle drip drips page splash whoosh pop wind heartbeat knock`
+(`{at, offset, type, gain}`). Scene-change whooshes and the end-card chime are automatic.
+
+## Don'ts
+- Don't change the voice (`am_michael`, speed 0.92): the owner picked it.
+- Don't recreate other creators' videos or characters; don't invent true-story claims or statistics.
+- Don't commit `out/`, models or videos to git (videos go to Releases).

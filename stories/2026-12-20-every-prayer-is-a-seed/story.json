@@ -1,0 +1,35 @@
+{
+ "title": "Every Prayer Is a Seed",
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261220, "brightAt": "shoot"},
+ "neg": ["disappeared", "nothing", "working"],
+ "segments": [
+  {"id": "q", "text": "Does praying over your child actually change anything?", "hl": ["change"], "gap": 0.7},
+  {"id": "night", "text": "Every night, a mother knelt by her daughter's bed and prayed.", "hl": ["prayed."]},
+  {"id": "dark", "text": "But some nights, it felt like her words just disappeared into the dark.", "hl": ["disappeared"], "gap": 0.7},
+  {"id": "plant", "text": "One spring, they planted seeds together in the garden.", "hl": ["seeds"], "tag": "ONE SPRING"},
+  {"id": "check", "text": "Every morning, the little girl ran outside to check.", "hl": []},
+  {"id": "nothing", "text": "Nothing.", "hl": ["Nothing."], "tag": "DAY 3", "gap": 0.5},
+  {"id": "still", "text": "Still nothing.", "hl": ["nothing."], "tag": "DAY 7", "gap": 0.5},
+  {"id": "dig", "text": "\"Mum, it's not working,\" she sighed. \"Let's dig them up.\"", "hl": ["working,\""], "gap": 0.6},
+  {"id": "wait", "text": "Her mother smiled. \"Wait. Before anything grows up, the roots grow down.\"", "hl": ["roots", "down.\""]},
+  {"id": "see", "text": "\"You just can't see it yet.\"", "hl": ["yet.\""], "tag": "ROOTS FIRST", "gap": 0.8},
+  {"id": "shoot", "text": "A few days later, a tiny green shoot broke through the soil.", "hl": ["shoot"], "gap": 0.9},
+  {"id": "turn", "text": "That's what your prayers are doing.", "hl": ["prayers"], "gap": 0.5},
+  {"id": "seed", "text": "Every word you speak over your child is a seed.", "hl": ["seed."], "tag": "EVERY PRAYER IS A SEED", "gap": 0.6},
+  {"id": "years", "text": "Some take root tonight. Some bloom years from now.", "hl": ["bloom"], "gap": 0.8},
+  {"id": "verse", "text": "Let us not be weary in doing good, for we will reap in due season, if we don't give up.", "hl": ["reap", "give", "up."], "gap": 1.0},
+  {"id": "keep", "text": "So keep praying. Even when you can't see it yet.", "hl": ["keep", "praying."], "gap": 0.9},
+  {"id": "cta", "text": "Plant a prayer over your child every day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "dark", "type": "wind", "offset": 0.5},
+  {"at": "plant", "type": "drip", "offset": 2.4},
+  {"at": "nothing", "type": "pop"},
+  {"at": "still", "type": "pop"},
+  {"at": "shoot", "type": "sparkle", "offset": 1.4},
+  {"at": "seed", "type": "chime", "offset": 1.0},
+  {"at": "years", "type": "sparkle", "offset": 2.0, "gain": 0.6}
+ ]
+}
