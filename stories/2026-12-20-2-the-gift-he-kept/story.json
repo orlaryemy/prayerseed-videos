@@ -1,0 +1,38 @@
+{
+ "title": "The Gift He Kept",
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 202612202, "brightAt": "open"},
+ "neg": ["broken", "lost", "forgotten", "break.", "won't"],
+ "segments": [
+  {"id": "q", "text": "Which Christmas gift will your child keep the longest?", "hl": ["longest?"], "gap": 0.7},
+  {"id": "morning", "text": "Imagine Christmas morning. Paper everywhere. A robot, a game, a brand-new bike.", "hl": ["Christmas"], "tag": "CHRISTMAS MORNING"},
+  {"id": "spring", "text": "By spring, the robot is broken and the game is lost under the bed.", "hl": ["broken", "lost"], "tag": "BY SPRING", "gap": 0.6},
+  {"id": "one", "text": "But after the last present, Dad brings out one more box.", "hl": ["one", "more"]},
+  {"id": "small", "text": "It's small. And old. Not even wrapped.", "hl": ["small."], "gap": 0.5},
+  {"id": "open", "text": "Inside are folded notes. One for every Christmas since Sam was born.", "hl": ["notes.", "every"]},
+  {"id": "n1", "text": "\"Lord, give him a kind heart.\"", "hl": ["kind"]},
+  {"id": "n2", "text": "\"Help him know he is never alone.\"", "hl": ["never", "alone.\""]},
+  {"id": "n3", "text": "\"Make him brave. Keep him close to You.\"", "hl": ["brave.", "close"], "gap": 0.6},
+  {"id": "asks", "text": "\"You prayed for me,\" Sam whispers. \"Every year?\"", "hl": ["prayed"]},
+  {"id": "dad", "text": "Dad nods. \"Since before you could say my name.\"", "hl": ["before"], "gap": 0.8},
+  {"id": "turn", "text": "The robot will break. The jumper won't fit. But those prayers? He keeps them.", "hl": ["keeps"], "gap": 0.6},
+  {"id": "apply", "text": "That's the gift your children keep the longest. And it isn't under the tree.", "hl": ["longest."], "tag": "THE LONGEST GIFT", "gap": 0.8},
+  {"id": "verse", "text": "Every good gift and every perfect gift is from above, coming down from the Father of lights.", "hl": ["good", "gift", "above,"], "gap": 1.0},
+  {"id": "action", "text": "This Christmas, write one prayer for your child. Fold it. Keep it.", "hl": ["write", "prayer"], "tag": "TRY THIS"},
+  {"id": "give", "text": "And one day, give them the box.", "hl": ["box."], "tag": "ONE DAY", "gap": 0.9},
+  {"id": "cta", "text": "Pray over your children all year round, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "morning", "type": "pop", "offset": 1.5},
+  {"at": "one", "type": "knock", "offset": 2.2, "gain": 0.6},
+  {"at": "open", "type": "page", "offset": 0.3},
+  {"at": "open", "type": "sparkle", "offset": 1.0},
+  {"at": "n1", "type": "page"},
+  {"at": "n2", "type": "page"},
+  {"at": "n3", "type": "page"},
+  {"at": "dad", "type": "heartbeat", "offset": 0.5, "gain": 0.5},
+  {"at": "apply", "type": "chime", "offset": 1.8},
+  {"at": "give", "type": "sparkle", "offset": 1.0, "gain": 0.6}
+ ]
+}

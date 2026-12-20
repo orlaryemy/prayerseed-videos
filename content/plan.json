@@ -2,7 +2,7 @@
  "_note": "Daily runs pick the first 'todo' item whose 'after' date (if any) has passed, preferring items whose 'by' date is soonest. Mark it 'done' with the date and story folder. Add new ideas at the end when fewer than 10 'todo' items remain.",
  "items": [
   {"id": "every-prayer-is-a-seed", "status": "done", "date": "2026-12-20", "story": "stories/2026-12-20-every-prayer-is-a-seed", "topic": "Does praying over your child change anything? Seed parable: roots grow down before anything shows.", "verse": "Galatians 6:9"},
-  {"id": "christmas-gift", "status": "todo", "by": "2026-12-24", "topic": "Christmas: the gift your children will keep longest isn't under the tree. A child finds a box of notes: years of a parent's prayers for them.", "verse": "James 1:17"},
+  {"id": "christmas-gift", "status": "done", "date": "2026-12-20", "story": "stories/2026-12-20-2-the-gift-he-kept", "by": "2026-12-24", "topic": "Christmas: the gift your children will keep longest isn't under the tree. A child finds a box of notes: years of a parent's prayers for them.", "verse": "James 1:17"},
   {"id": "new-year-blessing", "status": "todo", "after": "2026-12-27", "by": "2027-01-01", "topic": "New Year: speak a blessing over your child for 2027, line by line (Numbers 6:24-26 as a bedtime blessing).", "verse": "Numbers 6:24-26"},
   {"id": "back-to-school-jan", "status": "todo", "after": "2027-01-01", "by": "2027-01-06", "topic": "First morning back at school after Christmas: a 30-second doorstep prayer for a nervous child.", "verse": "Joshua 1:9"},
   {"id": "too-tired-to-pray", "status": "todo", "topic": "Too tired to pray? A mum falls asleep mid-prayer; the story of the widow's two small coins - God sees small offerings.", "verse": "Mark 12:43-44"},
