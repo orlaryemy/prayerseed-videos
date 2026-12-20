@@ -1,0 +1,2 @@
+- [2026-12-20-2-the-gift-he-kept.mp4](videos/2026-12-20-2-the-gift-he-kept.mp4) · The Gift He Kept · [caption](videos/2026-12-20-2-the-gift-he-kept.txt)
+- [2026-12-20-every-prayer-is-a-seed.mp4](videos/2026-12-20-every-prayer-is-a-seed.mp4) · Every Prayer Is a Seed · [caption](videos/2026-12-20-every-prayer-is-a-seed.txt)
