@@ -1,7 +1,7 @@
 # PrayerSeed videos
 
 Daily short-form videos for PrayerSeed (TikTok first). Each video lives in `stories/<date>-<slug>/`
-(script, scenes, caption); finished MP4s are published as GitHub Releases of this repo.
+(script, scenes, caption); finished MP4s and captions are on the `videos` branch (see its index.md).
 
 - Build one: `bash setup.sh && bash engine/make.sh stories/<dir>` -> `stories/<dir>/out/final.mp4`
 - How the daily automation works and how to write a story: see `CLAUDE.md` and `content/`.

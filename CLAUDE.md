@@ -23,9 +23,10 @@ Read `content/style.md` (how to write one) and `content/captions.md` (caption + 
 5. Render: `bash engine/make.sh stories/<dir> video`, then look at `out/sheet_final.jpg`.
 6. Mark the plan item `done` (date + story path). Commit (`story.json`, `scenes.js`, `caption.txt`,
    `content/plan.json`; `out/` is git-ignored) to `main` and push.
-7. Publish: `gh release create <dir-name> stories/<dir>/out/final.mp4#video.mp4 stories/<dir>/caption.txt --repo orlaryemy/prayerseed-videos --title "<date> · <title>" --notes-file stories/<dir>/caption.txt`
+7. Publish: `bash engine/publish.sh stories/<dir>` (stores the MP4 + caption on the `videos` branch and
+   prints its link; GitHub Releases are not available to these sessions).
 8. Deliver: send the mp4 with SendUserFile (status proactive), and end with the caption text in a
-   code block so it can be copied, plus: the release link, and a reminder to add a trending sound at
+   code block so it can be copied, plus: the video link from step 7, and a reminder to add a trending sound at
    low volume and turn on TikTok's AI-generated label.
 
 If something breaks, fix it and keep going; a late video beats no video. If the render truly fails,
@@ -64,4 +65,4 @@ Story `sfx` types: `chime sparkle drip drips page splash whoosh pop wind heartbe
 ## Don'ts
 - Don't change the voice (`am_michael`, speed 0.92): the owner picked it.
 - Don't recreate other creators' videos or characters; don't invent true-story claims or statistics.
-- Don't commit `out/`, models or videos to git (videos go to Releases).
+- Don't commit `out/`, models or videos to `main` (videos go to the `videos` branch via publish.sh).
