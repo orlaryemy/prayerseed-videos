@@ -1,0 +1,39 @@
+{
+ "title": "Two Small Coins",
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261221, "brightAt": "turn"},
+ "neg": ["nothing.", "finish.\"", "asleep"],
+ "segments": [
+  {"id": "q", "text": "Too tired to pray over your kids tonight?", "hl": ["tired"], "gap": 0.7},
+  {"id": "late", "text": "Ten o'clock. The dishes are done. The kids are finally asleep.", "hl": ["finally"], "tag": "TEN O'CLOCK"},
+  {"id": "kneel", "text": "Mum kneels by the bed. \"Lord, please keep them safe, and...\"", "hl": ["safe,"]},
+  {"id": "asleep", "text": "And she falls asleep mid-sentence.", "hl": ["mid-sentence."], "gap": 0.6},
+  {"id": "wake", "text": "She wakes at midnight, stiff and sorry. \"I couldn't even finish.\"", "hl": ["midnight,"], "gap": 0.7},
+  {"id": "story", "text": "Jesus once sat in the temple, watching people give.", "hl": ["Jesus"], "tag": "MARK 12"},
+  {"id": "rich", "text": "Rich people poured in handfuls of coins. Clink, clink, clink.", "hl": ["handfuls"]},
+  {"id": "widow", "text": "Then a poor widow dropped in two tiny coins. Almost nothing.", "hl": ["two", "tiny"], "gap": 0.6},
+  {"id": "jesus", "text": "Jesus called his disciples over and pointed at her.", "hl": ["pointed"]},
+  {"id": "verse", "text": "This poor widow gave more than all those who are giving into the treasury.", "hl": ["more", "all"], "gap": 1.0},
+  {"id": "why", "text": "They gave what was left over. She gave everything she had.", "hl": ["everything"], "gap": 0.7},
+  {"id": "turn", "text": "God doesn't measure your prayers by how long they are.", "hl": ["measure"], "tag": "TWO SMALL COINS"},
+  {"id": "apply", "text": "A half-finished prayer from a worn-out parent? That's two small coins.", "hl": ["two", "small", "coins."], "gap": 0.6},
+  {"id": "seen", "text": "He sees it. And He counts it.", "hl": ["sees", "counts"], "gap": 0.9},
+  {"id": "action", "text": "Tonight, if all you have is one sentence, pray it over them.", "hl": ["one", "sentence,"], "tag": "TONIGHT"},
+  {"id": "rest", "text": "Then rest. The God who sees you keeps watch while you sleep.", "hl": ["rest.", "watch"], "gap": 0.9},
+  {"id": "cta", "text": "Small prayers count. Pray every day with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "late", "type": "drip", "offset": 1.2, "gain": 0.6},
+  {"at": "asleep", "type": "wind", "offset": 0.4, "gain": 0.5},
+  {"at": "wake", "type": "heartbeat", "offset": 0.2, "gain": 0.5},
+  {"at": "rich", "type": "pop", "offset": 2.6},
+  {"at": "rich", "type": "pop", "offset": 3.0},
+  {"at": "rich", "type": "pop", "offset": 3.4},
+  {"at": "widow", "type": "drip", "offset": 2.0},
+  {"at": "widow", "type": "drip", "offset": 2.4},
+  {"at": "turn", "type": "chime", "offset": 2.0},
+  {"at": "apply", "type": "sparkle", "offset": 2.8},
+  {"at": "seen", "type": "chime", "offset": 0.8, "gain": 0.7}
+ ]
+}
