@@ -39,7 +39,17 @@ and `content/captions.md` (caption + hashtags) before writing. Videos go out Mon
    TikTok's AI-generated label on). The Buffer key is injected by the network proxy of the PrayerSeed cloud
    environment; never ask for it or write it anywhere. If posting fails, retry once; if it still fails,
    deliver anyway and say clearly that it was NOT posted and why, so the owner can post by hand.
-9. Deliver: send the mp4 with SendUserFile (status proactive), and end with: whether it was posted to TikTok,
+8b. Website page (only `prayer` and `story` videos): add the companion page to www.prayerseed.app/prayers.
+   Attach the site repo if it isn't (add_repo orlaryemy/prayerseed-web, push access), then write
+   `~/prayerseed-web/content/prayers/<slug>.html`, copying the newest file there: JSON header (title, seo_title <= 60 chars,
+   description <= 155, published = today, tag, `tiktok` = the live link from step 8, keywords = the search phrases parents
+   type), then 350-600 words: short lead, the prayer (or the story retold) in `<blockquote class="prayer">`, the verse
+   (WEB), 3-4 practical tips, and a 2-question `faq-block`. Slug = the main search phrase, e.g.
+   `prayer-for-child-starting-exams`, `noahs-ark-bedtime-story-for-kids`. Then
+   `bash engine/web_page.sh stories/<dir> <slug> <seconds>` (seconds = a frame that shows the prayer card or the best
+   illustration). Never invent facts; no medical claims beyond "talk to your GP". If this step fails, say so in delivery
+   but don't block the video.
+9. Deliver: send the mp4 with SendUserFile (status proactive), and end with: whether it was posted to TikTok, the website page link (if any),
    the caption text in a code block, the video link from step 7, and (only if not posted) a reminder to post it
    by hand with the AI-generated label on.
 
