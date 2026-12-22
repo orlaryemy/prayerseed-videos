@@ -14,6 +14,13 @@ and `content/captions.md` (caption + hashtags) before writing. Videos go out Mon
 1. `bash setup.sh` (installs Python deps and downloads the voice model; ~1-2 min).
 2. Find today's format (UK weekday, `content/formats.md`), then pick the topic from `content/plan.json` (rules in its
    `_note`). Use the topic as a starting point; you write the video in that format's shape. Keep the plan topped up per its `_note`.
+   **Mondays only, first (you are also the social media manager):** run `python3 engine/stats.py`
+   (writes `content/performance.md`), read it, and add a dated entry to `content/review.md`: which formats and
+   hooks got the most views, average watch time and shares, and what you'll change. Then act on it in
+   `content/plan.json`: reorder the `todo` items, add ideas like the winners, and drop or rework ideas like the
+   weakest. Keep the weekday rotation in `content/formats.md` unless one format has clearly under-performed for
+   3+ weeks; then you may give its slot to the best format, and note why in `review.md`. With little data
+   (first weeks, under ~200 views a post), change nothing big; just note it. Commit these files with the day's video.
 3. Create `stories/YYYY-MM-DD-<slug>/` with:
    - `story.json` — segments, tags, highlights, gaps, music seed (use the date as a number), sfx cues.
      Copy the shape of the newest story in `stories/`.
