@@ -1,3 +1,4 @@
+- [2026-12-22-scared-of-the-dark.mp4](videos/2026-12-22-scared-of-the-dark.mp4) · A Prayer for When They're Scared of the Dark · [caption](videos/2026-12-22-scared-of-the-dark.txt)
 - [2026-12-21-two-small-coins.mp4](videos/2026-12-21-two-small-coins.mp4) · Two Small Coins · [caption](videos/2026-12-21-two-small-coins.txt)
 - [2026-12-20-2-the-gift-he-kept.mp4](videos/2026-12-20-2-the-gift-he-kept.mp4) · The Gift He Kept · [caption](videos/2026-12-20-2-the-gift-he-kept.txt)
 - [2026-12-20-every-prayer-is-a-seed.mp4](videos/2026-12-20-every-prayer-is-a-seed.mp4) · Every Prayer Is a Seed · [caption](videos/2026-12-20-every-prayer-is-a-seed.txt)
