@@ -13,6 +13,10 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - TikTok @prayerseed is a new account (first posts 22 Dec 2026). Growth is expected to be slow at first; be patient.
 - Instagram and Facebook will come later; the owner will say when (connect in Buffer, then add to the daily run).
 - UK audience: say "Mum", British spelling.
+- 2026-12-22: Bedtime-story videos must have SOFTER music: story.json `"format": "story"` switches audio.py to the
+  `lullaby` mood (slower, fewer notes, warmer, about 30% quieter, softer sound effects). Don't make it louder.
+- 2026-12-22: The owner made Claude the social media manager, with permission to update this memory and to try
+  new things on the account. Run experiments one or two at a time, log them below, judge them at Monday reviews.
 
 ## What works (creative)
 - 2026-12-22: Prayer format: a short relatable scene (child scared of the dark), then the prayer read slowly on a
@@ -36,10 +40,24 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-21: GitHub Releases are blocked in these sessions (403); videos live on the `videos` branch instead.
 - 2026-12-20: Contact sheets with ffmpeg need `-frames:v 1`.
 
+## Experiments (social media manager)
+Run 1-2 at a time, for at least 2 weeks each (a new account's numbers are noisy). Record start date, what
+changed, how to judge it, and the verdict. Keep what works (move it to "What works"), drop what doesn't.
+- E1 (running from 2026-12-23): cover titles. Every video opens with a bold title card (story.json `cover`), and
+  Buffer uses the 1.2 s frame as the TikTok cover, so the profile grid reads like a library ("A prayer for your child
+  scared of the dark"). Judge: views from search/profile and follows per post vs the first posts; keep unless worse.
+- E2 (running from 2026-12-23): comment prompt. End each caption (before the hashtags) with one easy, warm question
+  parents can answer in a word, e.g. "What does your little one pray for at bedtime? 🙏" or "Type 'Amen' if you
+  prayed this tonight." Never ask for children's names, photos or personal details. Judge: comments per post.
+- Next ideas (not started): posting time test (18:20 vs 20:00, needs buffer_post.py to schedule with dueAt);
+  a named bedtime series ("Bedtime Bible Stories, part 1, 2, 3..." with matching covers) to encourage follows;
+  a weekly "prayer of the week" repeat format; a 30-45 s cut of the best prayer for a second post.
+
 ## Performance notes (from the Monday reviews; see content/review.md for detail)
 - (none yet: first real review Monday 4 January 2027)
 
 ## Improvement log (one small improvement per run)
+- 2026-12-22: Lullaby music mood for bedtime stories (audio.py) and cover-title overlay (core.js `coverTitle`).
 - 2026-12-22: Added illustrated app screens to lib.js (phone, appPrayerScreen, appHomeScreen, appStoryScreen,
   verseWidget) for app-demo videos.
 

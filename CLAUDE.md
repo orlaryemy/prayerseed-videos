@@ -23,6 +23,9 @@ and `content/captions.md` (caption + hashtags) before writing. Videos go out Mon
    (first weeks, under ~200 views a post), change nothing big; just note it. Commit these files with the day's video.
 3. Create `stories/YYYY-MM-DD-<slug>/` with:
    - `story.json` — segments, tags, highlights, gaps, music seed (use the date as a number), sfx cues.
+     Always set `"format"` (scripture|prayer|tip|story|app); `story` gets the soft lullaby music automatically
+     (owner's request). Always set `"cover": {"kicker": "Bedtime prayer", "lines": ["A prayer for your child", "scared of the dark"]}`:
+     2 short lines (max ~24 characters each) with the search phrase; it shows over the first 2.6 s and becomes the TikTok cover.
      Copy the shape of the newest story in `stories/`.
    - `scenes.js` — `window.SCENES = [...]`, one entry per scene; the last is `{ ids:['cta'], endcard:true, draw(){} }`.
    - `caption.txt` — per `content/captions.md`.

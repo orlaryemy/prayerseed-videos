@@ -24,6 +24,7 @@ the prayer rests on. Close: "Save this and pray it tonight." Caption: write the 
 too (people save it), then hashtags.
 
 ## story - Bible bedtime story (60-90 s)
+Set `"format": "story"` in story.json: the soundtrack switches to the soft `lullaby` mood (owner's request).
 A Bible story retold simply for children, told so a parent could play it at bedtime: Noah, David and
 Goliath, Daniel, Jonah, Jesus calms the storm, the lost sheep, Zacchaeus, feeding the 5,000, baby Moses,
 Ruth, Samuel hears God... Stay true to the Bible text (no invented miracles or dialogue that changes the

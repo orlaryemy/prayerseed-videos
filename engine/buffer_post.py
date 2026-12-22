@@ -54,7 +54,7 @@ def main():
         edges = q['assets']['edges']; status = edges[0]['node']['status'] if edges else 'processing'
     # 3) create the post
     inp = {'channelId': ch['id'], 'text': caption, 'schedulingType': 'automatic', 'mode': 'shareNow', 'aiAssisted': True,
-           'assets': [{'video': {'id': aid, 'metadata': {'thumbnailOffset': 1500}}}],
+           'assets': [{'video': {'id': aid, 'metadata': {'thumbnailOffset': 1200}}}],
            'metadata': {'tiktok': {'isAiGenerated': True}}}
     if draft: inp['saveToDraft'] = True
     res = gql('mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post { id status dueAt } } ... on MutationError { message } } }', {'i': inp})['createPost']

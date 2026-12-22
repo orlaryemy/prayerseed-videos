@@ -21,6 +21,8 @@ for s in tl:
     a, _ = sf.read(os.path.join(OUT, f"vo_{s['id']}.wav")); i = int(s['start'] * SR); vo[i:i + len(a)] += a[:N - i]
 # ---- music: gentle piano + pad, seeded so each video differs a little ----
 mcfg = story.get('music', {}); seed = mcfg.get('seed', 1); rng = np.random.default_rng(seed)
+# mood 'lullaby' (default for bedtime-story videos, format 'story'): slower, quieter, no busy arpeggio, warmer tone.
+MOOD = mcfg.get('mood', 'lullaby' if story.get('format') == 'story' else 'default'); LUL = MOOD == 'lullaby'
 def note(f, dur, amp=0.2):
     n = int(dur * SR); tt = np.arange(n) / SR
     env = np.exp(-tt * 2.2) * (1 - np.exp(-tt * 200))
@@ -35,7 +37,7 @@ def add(buf, sec, a, g=1.0):
     i = int(sec * SR)
     if i >= len(buf) or i < 0: return
     buf[i:i + len(a)] += g * a[:len(buf) - i]
-key = int(rng.integers(-3, 3)); bpm = mcfg.get('bpm', int(rng.integers(66, 73))); beat = 60 / bpm; bar = 4 * beat
+key = int(rng.integers(-3, 3)); bpm = mcfg.get('bpm', int(rng.integers(54, 59)) if LUL else int(rng.integers(66, 73))); beat = 60 / bpm; bar = 4 * beat
 PROGS_DARK = [[[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]], [[57, 60, 64], [55, 59, 62], [53, 57, 60], [52, 55, 59]], [[50, 53, 57], [53, 57, 60], [48, 52, 55], [55, 59, 62]]]
 PROGS_BRIGHT = [[[53, 57, 60], [48, 52, 55], [55, 59, 62], [57, 60, 64], [53, 57, 60], [48, 52, 55], [50, 53, 57], [55, 59, 62]], [[48, 52, 55], [55, 59, 62], [57, 60, 64], [53, 57, 60]]]
 dark = PROGS_DARK[int(rng.integers(len(PROGS_DARK)))]; bright = PROGS_BRIGHT[int(rng.integers(len(PROGS_BRIGHT)))]
@@ -44,17 +46,18 @@ mus = np.zeros(N + SR * 8); pos = 0.0; bi = 0
 while pos < END:
     br = pos >= tb - 0.2; ch = [m + key for m in (bright[bi % len(bright)] if br else dark[bi % len(dark)])]
     add(mus, pos, pad([hz(m - 12) for m in ch], bar * 1.2, 0.045 if br else 0.035))
-    add(mus, pos, note(hz(ch[0] - 12), bar * 1.1, 0.16))
-    patt = [0, 1, 2, 3, 2, 1, 2, 3] if br else [0, 1, 2, 1, 2, 1, 0, 2]
+    add(mus, pos, note(hz(ch[0] - 12), bar * 1.1, 0.10 if LUL else 0.16))
+    patt = ([0, 2, 1, 2] if LUL else [0, 1, 2, 3, 2, 1, 2, 3]) if br else ([0, 1, 2, 1] if LUL else [0, 1, 2, 1, 2, 1, 0, 2])
+    step = beat if LUL else beat / 2
     for k, p in enumerate(patt):
         m = (ch + [ch[0] + 12])[p] + 12
-        add(mus, pos + k * beat / 2 + rng.normal(0, 0.006), note(hz(m), 2.5, 0.09 * (1.0 if k % 2 == 0 else 0.75)))
-    if br and bi % 2 == 0:
+        add(mus, pos + k * step + rng.normal(0, 0.006), note(hz(m), 3.0 if LUL else 2.5, (0.055 if LUL else 0.09) * (1.0 if k % 2 == 0 else 0.75)))
+    if br and bi % 2 == 0 and not LUL:
         for j, m in enumerate([ch[2] + 24, ch[1] + 24]): add(mus, pos + j * beat * 2, note(hz(m), 3, 0.05))
     pos += bar; bi += 1
 mus = mus[:N]
 ir_t = np.arange(int(2.2 * SR)) / SR; ir = rng.normal(0, 1, len(ir_t)) * np.exp(-ir_t * 2.8); ir /= np.sqrt((ir ** 2).sum())
-mus = 0.75 * mus + 0.45 * fftconvolve(mus, ir)[:N]; mus = sosfilt(butter(2, 5000, fs=SR, output='sos'), mus)
+mus = 0.75 * mus + 0.45 * fftconvolve(mus, ir)[:N]; mus = sosfilt(butter(2, 2800 if LUL else 5000, fs=SR, output='sos'), mus)
 tt = np.arange(N) / SR; mus *= np.minimum(1, tt / 2.0) * np.clip((END - tt) / 2.5, 0, 1)
 # ---- sfx ----
 sfx = np.zeros(N); srng = np.random.default_rng(seed + 100)
@@ -90,6 +93,6 @@ for c in story.get('sfx', []):
     add(sfx, SEG[c['at']]['start'] + c.get('offset', 0), SFX[c['type']](), c.get('gain', 1.0))
 # ---- mix: duck the music under the voice ----
 env = np.convolve(np.abs(vo), np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same'); duck = 1 - 0.45 * np.clip(env / 0.02, 0, 1)
-mix = vo + mus * 0.55 * duck + sfx; mix /= np.max(np.abs(mix)) * 1.12
+mix = vo + mus * (0.38 if LUL else 0.55) * duck + sfx * (0.6 if LUL else 1.0); mix /= np.max(np.abs(mix)) * 1.12
 sf.write(os.path.join(OUT, 'mix.wav'), mix, SR); sf.write(os.path.join(OUT, 'music.wav'), mus / np.max(np.abs(mus)) * 0.8, SR)
 print(f'timeline {END:.1f}s, {len(tl)} segments, {len(scenes)} scenes')

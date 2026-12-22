@@ -31,3 +31,7 @@ TikTok works like a search engine for parents ("prayer for my child", "bedtime b
 - Say the same phrase in the voiceover's first sentence (TikTok reads speech) and show it on screen (the captions do).
 - Then 1-2 natural keyword variations in the caption text (e.g. "bedtime prayer", "prayer for kids").
 - Hashtags per the list above; no more than 6.
+
+## Comment prompt (experiment E2, see memory.md)
+End the caption text, just above the hashtags, with one warm question that's easy to answer in a word or an emoji.
+Never ask for children's names, photos, schools or other personal details.

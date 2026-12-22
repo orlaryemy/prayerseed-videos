@@ -113,8 +113,26 @@ function renderFrame(T) {
     if (inXf && !prev.endcard) { drawScene(prev, T, offB); main.globalAlpha = 1 - ease((T - sc.t0) / xf); main.drawImage(offB, 0, 0); main.globalAlpha = 1; }
     finishNormal(T);
   }
+  coverTitle(T);
   const fi = 1 - clamp(T / 0.5), fo = clamp((T - (END - 0.7)) / 0.7), f = Math.max(fi, fo);
   if (f > 0) { main.fillStyle = `rgba(10,16,28,${f})`; main.fillRect(0, 0, W, H); }
+}
+// Cover title (story.cover = {kicker, lines[]}): bold title over the opening ~2.6 s, so TikTok's cover frame
+// (thumbnailOffset 1.2 s in buffer_post.py) shows what the video is. Fades out before the story takes over.
+function coverTitle(T) {
+  const c = STORY && STORY.cover; if (!c) return;
+  const a = T < 2.0 ? 1 : 1 - clamp((T - 2.0) / 0.6); if (a <= 0) return;
+  const lines = c.lines || [], size = lines.some(l => l.length > 20) ? 74 : 86, lh = size * 1.14;
+  const h = 120 + lines.length * lh + 40, y = 250, x = 90, w = 900;
+  main.save(); main.globalAlpha = a; main.translate(540, y + h / 2); const sc = lerp(0.96, 1, easeOut(T / 0.6)); main.scale(sc, sc); main.translate(-540, -(y + h / 2));
+  main.shadowColor = 'rgba(13,27,42,.35)'; main.shadowBlur = 40; main.shadowOffsetY = 12;
+  main.beginPath(); main.roundRect(x, y, w, h, 36); main.fillStyle = 'rgba(255,250,241,.96)'; main.fill(); main.shadowColor = 'transparent';
+  main.lineWidth = 4; main.strokeStyle = rgba(BRAND.gold, .8); main.stroke();
+  main.textAlign = 'center'; main.textBaseline = 'middle';
+  if (c.kicker) { main.font = '700 34px "DM Sans"'; main.letterSpacing = '5px'; main.fillStyle = BRAND.goldText; main.fillText(c.kicker.toUpperCase(), 540, y + 72); main.letterSpacing = '0px'; }
+  main.font = `700 ${size}px "Playfair Display"`; main.fillStyle = BRAND.navy;
+  lines.forEach((l, i) => main.fillText(l, 540, y + 130 + lh * (i + 0.5)));
+  main.restore();
 }
 function renderNormal(sc, T) { drawScene(sc, T, offA); main.drawImage(offA, 0, 0); finishNormal(T); }
 function finishNormal(T) {
