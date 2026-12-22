@@ -9,6 +9,8 @@ and `content/captions.md` (caption + hashtags) before writing. Videos go out Mon
 
 ## Daily run (do all of it, in order, without asking questions)
 
+0. One video a day: if `content/plan.json` already has an item marked `done` with today's UK date, today's
+   video is already out (the owner may have asked for it early). Don't make or post another; reply in one line and stop.
 1. `bash setup.sh` (installs Python deps and downloads the voice model; ~1-2 min).
 2. Find today's format (UK weekday, `content/formats.md`), then pick the topic from `content/plan.json` (rules in its
    `_note`). Use the topic as a starting point; you write the video in that format's shape. Keep the plan topped up per its `_note`.

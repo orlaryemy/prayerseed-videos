@@ -23,3 +23,11 @@ Rules
 - Trends: this setup can't see TikTok's live trends, and posts go out automatically through Buffer, so there is no trending sound; the video's own soundtrack is the audio.
 - TikTok's "AI-generated content" label is switched on automatically by engine/buffer_post.py.
 - Keep captions under 2,000 characters (TikTok's limit is 2,200).
+
+## TikTok search (SEO)
+TikTok works like a search engine for parents ("prayer for my child", "bedtime bible story"). For each video:
+- Put the main search phrase in the caption's first line, in plain words people type: e.g. "A prayer for your
+  child who's scared of the dark", "Bible bedtime story: Noah's ark for kids", "How to pray with your toddler".
+- Say the same phrase in the voiceover's first sentence (TikTok reads speech) and show it on screen (the captions do).
+- Then 1-2 natural keyword variations in the caption text (e.g. "bedtime prayer", "prayer for kids").
+- Hashtags per the list above; no more than 6.
