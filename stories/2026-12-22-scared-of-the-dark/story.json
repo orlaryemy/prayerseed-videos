@@ -1,0 +1,34 @@
+{
+ "title": "A Prayer for When They're Scared of the Dark",
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261222, "brightAt": "p1"},
+ "neg": ["shadow", "footsteps.", "scared"],
+ "segments": [
+  {"id": "q", "text": "A prayer for your child who's scared of the dark.", "hl": ["prayer", "dark."], "gap": 0.7},
+  {"id": "call", "text": "Lights out. Then a small voice: \"Mum? Can you leave the door open?\"", "hl": ["door", "open?\""], "tag": "LIGHTS OUT"},
+  {"id": "shadow", "text": "Every shadow looks like something. Every creak sounds like footsteps.", "hl": ["shadow", "creak"], "gap": 0.6},
+  {"id": "sit", "text": "So Mum sits on the bed, puts a hand on him, and prays.", "hl": ["prays."], "gap": 0.8},
+  {"id": "p1", "text": "\"Father, thank You that the dark is not dark to You.", "hl": ["not", "dark"], "tag": "SAVE THIS PRAYER"},
+  {"id": "p2", "text": "You see this room as clearly as the brightest morning.", "hl": ["clearly"]},
+  {"id": "p3", "text": "Watch over my child tonight. Stand guard at the door.", "hl": ["Watch", "guard"]},
+  {"id": "p4", "text": "When fear creeps in, remind them You are right here.", "hl": ["right", "here."]},
+  {"id": "p5", "text": "Quiet every worry. Give them peace, and sweet sleep.", "hl": ["peace,", "sleep."]},
+  {"id": "p6", "text": "And let them wake up knowing they are safe and loved.", "hl": ["safe", "loved."]},
+  {"id": "p7", "text": "In Jesus' name, Amen.\"", "say": "In Jesus' name. Amen.", "hl": ["Amen.\""], "gap": 1.0},
+  {"id": "why", "text": "Your child can sleep, because God never does.", "hl": ["never"], "tag": "PSALM 121", "gap": 0.5},
+  {"id": "verse", "text": "\"He who keeps Israel will neither slumber nor sleep.\"", "hl": ["neither", "slumber", "sleep.\""], "gap": 1.0},
+  {"id": "action", "text": "Save this prayer, and pray it over them tonight.", "hl": ["Save", "tonight."], "tag": "TONIGHT", "gap": 0.6},
+  {"id": "cta", "text": "A prayer for your child every night, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "call", "type": "knock", "offset": 0.2, "gain": 0.4},
+  {"at": "shadow", "type": "wind", "offset": 0.3, "gain": 0.5},
+  {"at": "shadow", "type": "heartbeat", "offset": 2.4, "gain": 0.5},
+  {"at": "p1", "type": "chime", "offset": 1.2, "gain": 0.7},
+  {"at": "p3", "type": "sparkle", "offset": 2.4},
+  {"at": "p7", "type": "chime", "offset": 1.0, "gain": 0.7},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "action", "type": "sparkle", "offset": 1.5}
+ ]
+}

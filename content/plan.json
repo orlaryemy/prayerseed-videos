@@ -70,10 +70,12 @@
   },
   {
    "id": "worried-child-bedtime",
-   "status": "todo",
+   "status": "done",
    "topic": "A child is scared of the dark; the parent prays over the room. God neither slumbers nor sleeps.",
    "verse": "Psalm 121:4",
-   "category": "prayer"
+   "category": "prayer",
+   "date": "2026-12-22",
+   "story": "stories/2026-12-22-scared-of-the-dark"
   },
   {
    "id": "name-in-prayer",
