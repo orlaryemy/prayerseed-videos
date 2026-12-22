@@ -25,9 +25,13 @@ Read `content/style.md` (how to write one) and `content/captions.md` (caption + 
    `content/plan.json`; `out/` is git-ignored) to `main` and push.
 7. Publish: `bash engine/publish.sh stories/<dir>` (stores the MP4 + caption on the `videos` branch and
    prints its link; GitHub Releases are not available to these sessions).
-8. Deliver: send the mp4 with SendUserFile (status proactive), and end with the caption text in a
-   code block so it can be copied, plus: the video link from step 7, and a reminder to add a trending sound at
-   low volume and turn on TikTok's AI-generated label.
+8. Post to TikTok: `python3 engine/buffer_post.py stories/<dir>` (uploads to Buffer and publishes now, with
+   TikTok's AI-generated label on). The Buffer key is injected by the network proxy of the PrayerSeed cloud
+   environment; never ask for it or write it anywhere. If posting fails, retry once; if it still fails,
+   deliver anyway and say clearly that it was NOT posted and why, so the owner can post by hand.
+9. Deliver: send the mp4 with SendUserFile (status proactive), and end with: whether it was posted to TikTok,
+   the caption text in a code block, the video link from step 7, and (only if not posted) a reminder to post it
+   by hand with the AI-generated label on.
 
 If something breaks, fix it and keep going; a late video beats no video. If the render truly fails,
 deliver the stills sheet and say what failed.

@@ -19,5 +19,6 @@ Rules
   - Core: #christianparenting #prayingparents #prayingmom #faithtok #christiantiktok
   - Topic: #bedtimeprayer #prayerforchildren #prayforyourkids #toddlermom #momsoftiktok #dadsoftiktok #teenparenting #backtoschool #bibleverse #biblestory #parable #christianmom #faithfamily #kidsprayer #ukmums
   - Seasonal: #christmas #newyear #easter #mothersday #fathersday #exams
-- Trends: this setup can't see TikTok's live trends. When posting, the person picks a trending sound in the app (Commercial Music Library for business accounts) at low volume under the voiceover.
-- Mark the post with TikTok's "AI-generated content" label (Settings when posting -> More options).
+- Trends: this setup can't see TikTok's live trends, and posts go out automatically through Buffer, so there is no trending sound; the video's own soundtrack is the audio.
+- TikTok's "AI-generated content" label is switched on automatically by engine/buffer_post.py.
+- Keep captions under 2,000 characters (TikTok's limit is 2,200).
