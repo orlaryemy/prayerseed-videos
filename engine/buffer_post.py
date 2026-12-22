@@ -61,7 +61,19 @@ def main():
     out = {'story': name, 'channel': ch['name'], 'draft': draft, 'asset': aid, 'result': res, 'at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
     json.dump(out, open(os.path.join(story, 'out', 'buffer.json'), 'w'), indent=1)
     if res.get('__typename') != 'PostActionSuccess': sys.exit('Buffer refused the post: ' + json.dumps(res))
-    print(('Saved as Buffer draft' if draft else 'Posted to TikTok via Buffer') + f" (channel {ch['name']}): post {res['post']['id']}, status {res['post'].get('status')}")
+    pid = res['post']['id']
+    if draft:
+        print(f"Saved as Buffer draft (channel {ch['name']}): post {pid}"); return
+    # 4) wait for TikTok to confirm (usually 1-3 minutes)
+    for _ in range(40):
+        time.sleep(15)
+        p = gql('query($id: PostId!) { post(input: { id: $id }) { status sentAt externalLink error { message } } }', {'id': pid})['post']
+        if p['status'] != 'sending': break
+    out['final'] = p; json.dump(out, open(os.path.join(story, 'out', 'buffer.json'), 'w'), indent=1)
+    if p['status'] == 'sent':
+        print(f"POSTED to TikTok ({ch['name']}): {p.get('externalLink') or 'link not available yet'}")
+    else:
+        sys.exit(f"NOT POSTED: Buffer status {p['status']}: {(p.get('error') or {}).get('message', 'no error message')}")
 
 if __name__ == '__main__':
     main()
