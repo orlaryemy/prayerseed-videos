@@ -4,7 +4,7 @@ This repo makes one short vertical video (1080x1920, 60-90 s) a day for PrayerSe
 (later Instagram Reels and Facebook): an animated parable or Bible story for Christian parents,
 with word-by-word captions, a voiceover, an original soundtrack, and a PrayerSeed end card.
 
-Read `content/formats.md` (the five formats and which one runs on which weekday), `content/style.md` (how to write one)
+**Read `memory.md` first**: the owner's decisions and everything learned so far. Then read `content/formats.md` (the five formats and which one runs on which weekday), `content/style.md` (how to write one)
 and `content/captions.md` (caption + hashtags) before writing. Videos go out Monday to Saturday; there is no Sunday run.
 
 ## Daily run (do all of it, in order, without asking questions)
@@ -52,6 +52,14 @@ and `content/captions.md` (caption + hashtags) before writing. Videos go out Mon
 9. Deliver: send the mp4 with SendUserFile (status proactive), and end with: whether it was posted to TikTok, the website page link (if any),
    the caption text in a code block, the video link from step 7, and (only if not posted) a reminder to post it
    by hand with the AI-generated label on.
+
+10. Learn and improve (every run, before delivering): update `memory.md` with what you learned today (anything
+   that went wrong and how you fixed it, what looked good, owner feedback, performance findings) and log ONE
+   small improvement you made this run in its "Improvement log": e.g. move a good scene helper into lib.js, fix a
+   recurring layout issue, add a character preset, improve a caption pattern, or try one item from its "Ideas
+   backlog". Keep improvements small and safe (re-render stills to check nothing broke). Never change the owner's
+   decisions listed at the top of memory.md. When the owner gives feedback in this session, record it there too.
+   Commit `memory.md` with the day's files.
 
 If something breaks, fix it and keep going; a late video beats no video. If the render truly fails,
 deliver the stills sheet and say what failed.
