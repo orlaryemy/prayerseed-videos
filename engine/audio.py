@@ -93,6 +93,19 @@ for c in story.get('sfx', []):
     add(sfx, SEG[c['at']]['start'] + c.get('offset', 0), SFX[c['type']](), c.get('gain', 1.0))
 # ---- mix: duck the music under the voice ----
 env = np.convolve(np.abs(vo), np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same'); duck = 1 - 0.45 * np.clip(env / 0.02, 0, 1)
-mix = vo + mus * (0.38 if LUL else 0.55) * duck + sfx * (0.6 if LUL else 1.0); mix /= np.max(np.abs(mix)) * 1.12
+bed = mus * (0.38 if LUL else 0.55) * duck; fx = sfx * (0.6 if LUL else 1.0)
+def _db(x): return 20 * np.log10(max(float(np.sqrt(np.mean(x ** 2))), 1e-9))
+def _win(x, sec=0.4): k = int(sec * SR); return np.sqrt(np.convolve(x ** 2, np.ones(k) / k, 'same'))
+speech = env > 0.004
+# ---- level rules (owner: soundtrack never too loud; sound effects never overshadow the soundtrack) ----
+# 1) music under the voice at least 15 dB below the voice (the lullaby mood already sits at about -16 dB: unchanged)
+v_db = _db(vo[speech]); over = _db(bed[speech]) - (v_db - 15.0)
+if over > 0: bed *= 10 ** (-over / 20)
+# 2) any sound effect, over a 0.4 s window, at most 3 dB above the music's average level and 12 dB below the voice
+cap = 10 ** (min(_db(bed) + 3.0, v_db - 12.0) / 20)
+fw = _win(fx); g = np.minimum(1.0, cap / np.maximum(fw, 1e-9)); k = int(0.08 * SR); g = np.convolve(g, np.ones(k) / k, 'same'); fx = fx * g
+fw = _win(fx)
+print(f"levels: voice {v_db:.1f} dB | music under voice {_db(bed[speech]):.1f} | music in gaps {_db(bed[~speech]):.1f} | loudest sfx {20*np.log10(fw.max()+1e-9):.1f}")
+mix = vo + bed + fx; mix /= np.max(np.abs(mix)) * 1.12
 sf.write(os.path.join(OUT, 'mix.wav'), mix, SR); sf.write(os.path.join(OUT, 'music.wav'), mus / np.max(np.abs(mus)) * 0.8, SR)
 print(f'timeline {END:.1f}s, {len(tl)} segments, {len(scenes)} scenes')

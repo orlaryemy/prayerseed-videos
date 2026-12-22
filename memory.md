@@ -15,6 +15,11 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - UK audience: say "Mum", British spelling.
 - 2026-12-22: Bedtime-story videos must have SOFTER music: story.json `"format": "story"` switches audio.py to the
   `lullaby` mood (slower, fewer notes, warmer, about 30% quieter, softer sound effects). Don't make it louder.
+  Owner approved it ("softer and better"): DON'T EDIT the lullaby music.
+- 2026-12-22: Owner: the soundtrack must never be too loud, and sound effects must never overshadow the soundtrack.
+  audio.py now enforces this on every video: music under the voice at least 15 dB below the voice; each sound
+  effect (0.4 s window) at most 3 dB above the music's average and 12 dB below the voice. Check the
+  `levels:` line printed by audio.py each run. Never loosen these limits.
 - 2026-12-22: The owner made Claude the social media manager, with permission to update this memory and to try
   new things on the account. Run experiments one or two at a time, log them below, judge them at Monday reviews.
 
