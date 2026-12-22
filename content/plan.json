@@ -1,35 +1,401 @@
 {
- "_note": "Daily runs pick the first 'todo' item whose 'after' date (if any) has passed, preferring items whose 'by' date is soonest. Mark it 'done' with the date and story folder. Add new ideas at the end when fewer than 10 'todo' items remain.",
+ "_note": "Daily runs (Monday-Saturday) pick today's format from content/formats.md by UK weekday. First, if a 'todo' item has a 'by' date within the next 3 days and its 'after' date has passed, make that one (seasonal). Otherwise make the first 'todo' item with today's 'category' whose 'after' date (if any) has passed. Mark it 'done' with the date and story folder. When fewer than 4 'todo' items remain in any category, add 5 new ideas for it at the end.",
  "items": [
-  {"id": "every-prayer-is-a-seed", "status": "done", "date": "2026-12-20", "story": "stories/2026-12-20-every-prayer-is-a-seed", "topic": "Does praying over your child change anything? Seed parable: roots grow down before anything shows.", "verse": "Galatians 6:9"},
-  {"id": "christmas-gift", "status": "done", "date": "2026-12-20", "story": "stories/2026-12-20-2-the-gift-he-kept", "by": "2026-12-24", "topic": "Christmas: the gift your children will keep longest isn't under the tree. A child finds a box of notes: years of a parent's prayers for them.", "verse": "James 1:17"},
-  {"id": "new-year-blessing", "status": "todo", "after": "2026-12-27", "by": "2027-01-01", "topic": "New Year: speak a blessing over your child for 2027, line by line (Numbers 6:24-26 as a bedtime blessing).", "verse": "Numbers 6:24-26"},
-  {"id": "back-to-school-jan", "status": "todo", "after": "2027-01-01", "by": "2027-01-06", "topic": "First morning back at school after Christmas: a 30-second doorstep prayer for a nervous child.", "verse": "Joshua 1:9"},
-  {"id": "too-tired-to-pray", "status": "done", "date": "2026-12-21", "story": "stories/2026-12-21-two-small-coins", "topic": "Too tired to pray? A mum falls asleep mid-prayer; the story of the widow's two small coins - God sees small offerings.", "verse": "Mark 12:43-44"},
-  {"id": "wriggly-toddler", "status": "todo", "topic": "My toddler won't sit still for prayer. Short, joyful, 3-line prayers count; Jesus welcomed the little children.", "verse": "Mark 10:14"},
-  {"id": "teen-closed-door", "status": "todo", "topic": "Your teenager shut the door. Keep praying on the other side of it. A parent prays outside a bedroom door for years; the son later says he heard.", "verse": "1 Thessalonians 5:17"},
-  {"id": "the-lighthouse", "status": "todo", "topic": "Parable: a lighthouse keeper keeps the lamp lit every night though he never sees the ships he saves. Your prayers are a light your child sails by.", "verse": "Psalm 119:105"},
-  {"id": "worried-child-bedtime", "status": "todo", "topic": "A child is scared of the dark; the parent prays over the room. God neither slumbers nor sleeps.", "verse": "Psalm 121:4"},
-  {"id": "name-in-prayer", "status": "todo", "topic": "Why praying your child's NAME matters: God calls us by name. Parent writes a child's name on a prayer list for 18 years.", "verse": "Isaiah 43:1"},
-  {"id": "the-oak-and-the-acorn", "status": "todo", "topic": "Parable: an old man plants an acorn knowing he'll never sit in its shade. Praying for grandchildren not yet born.", "verse": "Psalm 145:4"},
-  {"id": "exam-stress", "status": "todo", "topic": "Before an exam: a prayer for a stressed child - peace that guards hearts and minds.", "verse": "Philippians 4:6-7"},
-  {"id": "prodigal-light", "status": "todo", "topic": "For parents of a wandering child: the father in the prodigal son saw him 'while he was still far off' - he had been watching the road.", "verse": "Luke 15:20"},
-  {"id": "hannah", "status": "todo", "topic": "Hannah's prayer for Samuel: she prayed before he was born and dedicated him to God. Praying for your child before you even meet them.", "verse": "1 Samuel 1:27"},
-  {"id": "the-wall-of-stones", "status": "todo", "topic": "Joshua's memorial stones: keep a jar of answered prayers so your kids can see God's faithfulness. Family makes a 'stones jar'.", "verse": "Joshua 4:6-7"},
-  {"id": "school-gate", "status": "todo", "topic": "The prayer for the parent at the school gate: letting go and trusting God with what you can't control.", "verse": "1 Peter 5:7"},
-  {"id": "two-minute-routine", "status": "todo", "topic": "A 2-minute bedtime prayer routine: thank, ask, bless. Show it step by step with a family.", "verse": "Psalm 4:8"},
-  {"id": "timothys-grandmother", "status": "todo", "topic": "Lois and Eunice: Timothy's faith started with his grandmother and mother. Grandparents' prayers matter.", "verse": "2 Timothy 1:5"},
-  {"id": "the-sculptor", "status": "todo", "topic": "Parable: a sculptor says the statue was already inside the stone. God sees who your child is becoming; pray into it, not just about today's tantrum.", "verse": "Jeremiah 29:11"},
-  {"id": "angry-day", "status": "todo", "topic": "After a day you shouted at your kids: grace for parents. Pray together, say sorry, start again. His mercies are new every morning.", "verse": "Lamentations 3:22-23"},
-  {"id": "mustard-seed", "status": "todo", "topic": "Mustard seed faith: a tiny prayer can grow into something huge. Child plants a mustard seed.", "verse": "Matthew 17:20"},
-  {"id": "the-blanket", "status": "todo", "topic": "Parable: a grandmother knits a blanket one row a night for a baby she prays over. Years later it still covers the child. Covering your children in prayer.", "verse": "Psalm 91:4"},
-  {"id": "sick-child", "status": "todo", "topic": "Sitting up with a sick child at 3am. You are not alone in the night watch.", "verse": "Psalm 34:18"},
-  {"id": "friendships", "status": "todo", "topic": "Praying for your child's friendships: a child is left out at playtime; parent prays for one good friend; Jonathan and David.", "verse": "Proverbs 17:17"},
-  {"id": "phones-and-teens", "status": "todo", "topic": "Praying for a teen and their phone: guarding hearts in a noisy world.", "verse": "Proverbs 4:23"},
-  {"id": "watering-can", "status": "todo", "topic": "Parable: a cracked watering can leaks along the path - and flowers grow where it dripped. God uses imperfect parents.", "verse": "2 Corinthians 12:9"},
-  {"id": "future-spouse", "status": "todo", "topic": "Praying now for your child's future husband or wife, career and calling - long-range prayers.", "verse": "Proverbs 3:5-6"},
-  {"id": "dads-pray-too", "status": "todo", "topic": "A dad who didn't know how to pray over his kids starts with one sentence a night.", "verse": "Ephesians 6:4"},
-  {"id": "storm-in-the-boat", "status": "todo", "topic": "Jesus calms the storm: a bedtime story to tell a child who's anxious about tomorrow.", "verse": "Mark 4:39"},
-  {"id": "gratitude-jar", "status": "todo", "topic": "Teaching kids gratitude: three thank-yous at dinner. Giving thanks in everything.", "verse": "1 Thessalonians 5:18"}
+  {
+   "id": "every-prayer-is-a-seed",
+   "status": "done",
+   "date": "2026-12-20",
+   "story": "stories/2026-12-20-every-prayer-is-a-seed",
+   "topic": "Does praying over your child change anything? Seed parable: roots grow down before anything shows.",
+   "verse": "Galatians 6:9",
+   "category": "scripture"
+  },
+  {
+   "id": "christmas-gift",
+   "status": "done",
+   "date": "2026-12-20",
+   "story": "stories/2026-12-20-2-the-gift-he-kept",
+   "by": "2026-12-24",
+   "topic": "Christmas: the gift your children will keep longest isn't under the tree. A child finds a box of notes: years of a parent's prayers for them.",
+   "verse": "James 1:17",
+   "category": "tip"
+  },
+  {
+   "id": "new-year-blessing",
+   "status": "todo",
+   "after": "2026-12-27",
+   "by": "2027-01-01",
+   "topic": "New Year: speak a blessing over your child for 2027, line by line (Numbers 6:24-26 as a bedtime blessing).",
+   "verse": "Numbers 6:24-26",
+   "category": "scripture"
+  },
+  {
+   "id": "back-to-school-jan",
+   "status": "todo",
+   "after": "2027-01-01",
+   "by": "2027-01-06",
+   "topic": "First morning back at school after Christmas: a 30-second doorstep prayer for a nervous child.",
+   "verse": "Joshua 1:9",
+   "category": "prayer"
+  },
+  {
+   "id": "too-tired-to-pray",
+   "status": "done",
+   "date": "2026-12-21",
+   "story": "stories/2026-12-21-two-small-coins",
+   "topic": "Too tired to pray? A mum falls asleep mid-prayer; the story of the widow's two small coins - God sees small offerings.",
+   "verse": "Mark 12:43-44",
+   "category": "scripture"
+  },
+  {
+   "id": "wriggly-toddler",
+   "status": "todo",
+   "topic": "My toddler won't sit still for prayer. Short, joyful, 3-line prayers count; Jesus welcomed the little children.",
+   "verse": "Mark 10:14",
+   "category": "tip"
+  },
+  {
+   "id": "teen-closed-door",
+   "status": "todo",
+   "topic": "Your teenager shut the door. Keep praying on the other side of it. A parent prays outside a bedroom door for years; the son later says he heard.",
+   "verse": "1 Thessalonians 5:17",
+   "category": "scripture"
+  },
+  {
+   "id": "the-lighthouse",
+   "status": "todo",
+   "topic": "Parable: a lighthouse keeper keeps the lamp lit every night though he never sees the ships he saves. Your prayers are a light your child sails by.",
+   "verse": "Psalm 119:105",
+   "category": "scripture"
+  },
+  {
+   "id": "worried-child-bedtime",
+   "status": "todo",
+   "topic": "A child is scared of the dark; the parent prays over the room. God neither slumbers nor sleeps.",
+   "verse": "Psalm 121:4",
+   "category": "prayer"
+  },
+  {
+   "id": "name-in-prayer",
+   "status": "todo",
+   "topic": "Why praying your child's NAME matters: God calls us by name. Parent writes a child's name on a prayer list for 18 years.",
+   "verse": "Isaiah 43:1",
+   "category": "tip"
+  },
+  {
+   "id": "the-oak-and-the-acorn",
+   "status": "todo",
+   "topic": "Parable: an old man plants an acorn knowing he'll never sit in its shade. Praying for grandchildren not yet born.",
+   "verse": "Psalm 145:4",
+   "category": "scripture"
+  },
+  {
+   "id": "exam-stress",
+   "status": "todo",
+   "topic": "Before an exam: a prayer for a stressed child - peace that guards hearts and minds.",
+   "verse": "Philippians 4:6-7",
+   "category": "prayer"
+  },
+  {
+   "id": "prodigal-light",
+   "status": "todo",
+   "topic": "For parents of a wandering child: the father in the prodigal son saw him 'while he was still far off' - he had been watching the road.",
+   "verse": "Luke 15:20",
+   "category": "story"
+  },
+  {
+   "id": "hannah",
+   "status": "todo",
+   "topic": "Hannah's prayer for Samuel: she prayed before he was born and dedicated him to God. Praying for your child before you even meet them.",
+   "verse": "1 Samuel 1:27",
+   "category": "story"
+  },
+  {
+   "id": "the-wall-of-stones",
+   "status": "todo",
+   "topic": "Joshua's memorial stones: keep a jar of answered prayers so your kids can see God's faithfulness. Family makes a 'stones jar'.",
+   "verse": "Joshua 4:6-7",
+   "category": "tip"
+  },
+  {
+   "id": "school-gate",
+   "status": "todo",
+   "topic": "The prayer for the parent at the school gate: letting go and trusting God with what you can't control.",
+   "verse": "1 Peter 5:7",
+   "category": "prayer"
+  },
+  {
+   "id": "two-minute-routine",
+   "status": "todo",
+   "topic": "A 2-minute bedtime prayer routine: thank, ask, bless. Show it step by step with a family.",
+   "verse": "Psalm 4:8",
+   "category": "tip"
+  },
+  {
+   "id": "timothys-grandmother",
+   "status": "todo",
+   "topic": "Lois and Eunice: Timothy's faith started with his grandmother and mother. Grandparents' prayers matter.",
+   "verse": "2 Timothy 1:5",
+   "category": "story"
+  },
+  {
+   "id": "the-sculptor",
+   "status": "todo",
+   "topic": "Parable: a sculptor says the statue was already inside the stone. God sees who your child is becoming; pray into it, not just about today's tantrum.",
+   "verse": "Jeremiah 29:11",
+   "category": "scripture"
+  },
+  {
+   "id": "angry-day",
+   "status": "todo",
+   "topic": "After a day you shouted at your kids: grace for parents. Pray together, say sorry, start again. His mercies are new every morning.",
+   "verse": "Lamentations 3:22-23",
+   "category": "tip"
+  },
+  {
+   "id": "mustard-seed",
+   "status": "todo",
+   "topic": "Mustard seed faith: a tiny prayer can grow into something huge. Child plants a mustard seed.",
+   "verse": "Matthew 17:20",
+   "category": "story"
+  },
+  {
+   "id": "the-blanket",
+   "status": "todo",
+   "topic": "Parable: a grandmother knits a blanket one row a night for a baby she prays over. Years later it still covers the child. Covering your children in prayer.",
+   "verse": "Psalm 91:4",
+   "category": "scripture"
+  },
+  {
+   "id": "sick-child",
+   "status": "todo",
+   "topic": "Sitting up with a sick child at 3am. You are not alone in the night watch.",
+   "verse": "Psalm 34:18",
+   "category": "prayer"
+  },
+  {
+   "id": "friendships",
+   "status": "todo",
+   "topic": "Praying for your child's friendships: a child is left out at playtime; parent prays for one good friend; Jonathan and David.",
+   "verse": "Proverbs 17:17",
+   "category": "prayer"
+  },
+  {
+   "id": "phones-and-teens",
+   "status": "todo",
+   "topic": "Praying for a teen and their phone: guarding hearts in a noisy world.",
+   "verse": "Proverbs 4:23",
+   "category": "prayer"
+  },
+  {
+   "id": "watering-can",
+   "status": "todo",
+   "topic": "Parable: a cracked watering can leaks along the path - and flowers grow where it dripped. God uses imperfect parents.",
+   "verse": "2 Corinthians 12:9",
+   "category": "scripture"
+  },
+  {
+   "id": "future-spouse",
+   "status": "todo",
+   "topic": "Praying now for your child's future husband or wife, career and calling - long-range prayers.",
+   "verse": "Proverbs 3:5-6",
+   "category": "prayer"
+  },
+  {
+   "id": "dads-pray-too",
+   "status": "todo",
+   "topic": "A dad who didn't know how to pray over his kids starts with one sentence a night.",
+   "verse": "Ephesians 6:4",
+   "category": "tip"
+  },
+  {
+   "id": "storm-in-the-boat",
+   "status": "todo",
+   "topic": "Jesus calms the storm: a bedtime story to tell a child who's anxious about tomorrow.",
+   "verse": "Mark 4:39",
+   "category": "story"
+  },
+  {
+   "id": "gratitude-jar",
+   "status": "todo",
+   "topic": "Teaching kids gratitude: three thank-yous at dinner. Giving thanks in everything.",
+   "verse": "1 Thessalonians 5:18",
+   "category": "tip"
+  },
+  {
+   "id": "noah-rainbow",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: Noah, the ark and God's rainbow promise (Genesis 6-9), ending with a goodnight prayer.",
+   "verse": "Genesis 9:13"
+  },
+  {
+   "id": "david-goliath",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: young David faces Goliath with five smooth stones; God is bigger than the giant you face.",
+   "verse": "1 Samuel 17:47"
+  },
+  {
+   "id": "daniel-lions",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: Daniel keeps praying and God shuts the lions' mouths.",
+   "verse": "Daniel 6:22"
+  },
+  {
+   "id": "lost-sheep",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: the shepherd who leaves the 99 to find the one lost sheep; you are never lost to God.",
+   "verse": "Luke 15:6"
+  },
+  {
+   "id": "zacchaeus",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: Zacchaeus climbs a tree and Jesus calls him by name.",
+   "verse": "Luke 19:5"
+  },
+  {
+   "id": "jonah",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: Jonah runs away, the big fish, and God's second chance.",
+   "verse": "Jonah 2:2"
+  },
+  {
+   "id": "samuel-hears",
+   "status": "todo",
+   "category": "story",
+   "topic": "Bedtime story: little Samuel hears God call his name in the night - \"Speak, for your servant hears.\"",
+   "verse": "1 Samuel 3:10"
+  },
+  {
+   "id": "prayer-protection",
+   "status": "todo",
+   "category": "prayer",
+   "topic": "A prayer of protection over your child as they sleep tonight.",
+   "verse": "Psalm 4:8"
+  },
+  {
+   "id": "prayer-morning",
+   "status": "todo",
+   "category": "prayer",
+   "topic": "A 30-second morning prayer for your child before school.",
+   "verse": "Lamentations 3:22-23"
+  },
+  {
+   "id": "prayer-kindness",
+   "status": "todo",
+   "category": "prayer",
+   "topic": "A prayer for your child to be kind and brave with others.",
+   "verse": "Ephesians 4:32"
+  },
+  {
+   "id": "prayer-anxious",
+   "status": "todo",
+   "category": "prayer",
+   "topic": "A prayer for an anxious child: peace that guards their heart.",
+   "verse": "Philippians 4:6-7"
+  },
+  {
+   "id": "prayer-newborn",
+   "status": "todo",
+   "category": "prayer",
+   "topic": "A prayer over a newborn or a baby on the way.",
+   "verse": "Psalm 139:13-14"
+  },
+  {
+   "id": "tip-car-prayers",
+   "status": "todo",
+   "category": "tip",
+   "topic": "Turn the school run into prayer time: 3 car prayers (for the day, for a friend, thank-you).",
+   "verse": "Deuteronomy 6:7"
+  },
+  {
+   "id": "tip-blessing-door",
+   "status": "todo",
+   "category": "tip",
+   "topic": "Bless your kids at the front door every morning: one sentence, hand on the shoulder.",
+   "verse": "Numbers 6:24"
+  },
+  {
+   "id": "tip-teen-text",
+   "status": "todo",
+   "category": "tip",
+   "topic": "Praying with a teenager who won't pray out loud: send a one-line prayer text.",
+   "verse": "Proverbs 22:6"
+  },
+  {
+   "id": "tip-kids-pray",
+   "status": "todo",
+   "category": "tip",
+   "topic": "Teach kids to pray in their own words: the \"thank you, sorry, please\" pattern.",
+   "verse": "Matthew 6:9"
+  },
+  {
+   "id": "scripture-weary",
+   "status": "todo",
+   "category": "scripture",
+   "topic": "For the worn-out parent: come to Me, all who are weary.",
+   "verse": "Matthew 11:28"
+  },
+  {
+   "id": "scripture-not-alone",
+   "status": "todo",
+   "category": "scripture",
+   "topic": "You are not parenting alone: God goes before you.",
+   "verse": "Deuteronomy 31:8"
+  },
+  {
+   "id": "scripture-new-mercies",
+   "status": "todo",
+   "category": "scripture",
+   "topic": "Yesterday went badly - His mercies are new this morning.",
+   "verse": "Lamentations 3:22-23"
+  },
+  {
+   "id": "app-name-prayer",
+   "status": "todo",
+   "category": "app",
+   "topic": "\"I never know what to pray for my kids\": a mum opens PrayerSeed and gets a Night prayer written for her daughter by name, with a verse.",
+   "verse": ""
+  },
+  {
+   "id": "app-bedtime-story",
+   "status": "todo",
+   "category": "app",
+   "topic": "Bedtime in two minutes: a dad picks a Bible bedtime story in PrayerSeed and reads it to his son.",
+   "verse": ""
+  },
+  {
+   "id": "app-streak",
+   "status": "todo",
+   "category": "app",
+   "topic": "Small every day: a family's prayer streak grows from 1 day to 30, Morning, Midday and Night.",
+   "verse": ""
+  },
+  {
+   "id": "app-widget",
+   "status": "todo",
+   "category": "app",
+   "topic": "A verse on your home screen: the PrayerSeed widget reminds a busy mum to pray at the school gate.",
+   "verse": ""
+  },
+  {
+   "id": "app-co-parent",
+   "status": "todo",
+   "category": "app",
+   "topic": "Praying together from two places: a mum and a dad (or grandparent) share a child in PrayerSeed and pray the same prayer.",
+   "verse": ""
+  },
+  {
+   "id": "app-journal",
+   "status": "todo",
+   "category": "app",
+   "topic": "Remember what God has done: a parent writes answered prayers in the PrayerSeed journal and reads them years later.",
+   "verse": ""
+  }
  ]
 }

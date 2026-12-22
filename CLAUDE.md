@@ -4,13 +4,14 @@ This repo makes one short vertical video (1080x1920, 60-90 s) a day for PrayerSe
 (later Instagram Reels and Facebook): an animated parable or Bible story for Christian parents,
 with word-by-word captions, a voiceover, an original soundtrack, and a PrayerSeed end card.
 
-Read `content/style.md` (how to write one) and `content/captions.md` (caption + hashtags) before writing.
+Read `content/formats.md` (the five formats and which one runs on which weekday), `content/style.md` (how to write one)
+and `content/captions.md` (caption + hashtags) before writing. Videos go out Monday to Saturday; there is no Sunday run.
 
 ## Daily run (do all of it, in order, without asking questions)
 
 1. `bash setup.sh` (installs Python deps and downloads the voice model; ~1-2 min).
-2. Pick today's topic from `content/plan.json` (rules in its `_note`). Use the topic as a starting
-   point; you write the story. If fewer than 10 `todo` items remain, add 5 new ideas.
+2. Find today's format (UK weekday, `content/formats.md`), then pick the topic from `content/plan.json` (rules in its
+   `_note`). Use the topic as a starting point; you write the video in that format's shape. Keep the plan topped up per its `_note`.
 3. Create `stories/YYYY-MM-DD-<slug>/` with:
    - `story.json` — segments, tags, highlights, gaps, music seed (use the date as a number), sfx cues.
      Copy the shape of the newest story in `stories/`.

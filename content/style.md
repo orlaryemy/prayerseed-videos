@@ -2,6 +2,8 @@
 
 Audience: Christian parents (mostly 22-45), grandparents and guardians; UK first (say "Mum"), welcoming to everyone. Non-denominational. The app's promise: "Covering Your Children in Prayer".
 
+Each format (content/formats.md) has its own shape and length; this is the default `scripture`/parable shape.
+
 Shape (60-90 seconds, 14-20 segments, about 170-230 words):
 1. Hook (segment 1, under 4 seconds): a question parents actually ask, or a tension. e.g. "Does praying over your child actually change anything?"
 2. "There's an old story..." / a short parable or Bible story told simply, with one strong visual metaphor (seed, lighthouse, blanket, basket...). Concrete actions, small details, dialogue.

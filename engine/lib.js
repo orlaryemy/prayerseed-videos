@@ -308,3 +308,64 @@ function thoughtBubble(x, y, w, h, drawFn) { circle(x - w * 0.42, y + h * 0.62, 
 function speechBubble(x, y, label, { size = 40, tail = 'down' } = {}) { ctx.font = `700 ${size}px "DM Sans"`; const tw = ctx.measureText(label).width; rr(x - tw / 2 - 30, y - size, tw + 60, size * 2, 24); shape('#fffaf1', 4); if (tail === 'down') poly([[x - 16, y + size - 2], [x + 16, y + size - 2], [x, y + size + 26]], '#fffaf1', 0); text(label, x, y + 2, { size, weight: 700 }); }
 function questionMark(x, y, T, a = 1, col = '#ffd77a') { if (a <= 0) return; const b = Math.sin(T * 2) * 8; ctx.save(); ctx.globalAlpha *= a; glow(x, y - 70 + b, 180, col, 0.45); text('?', x, y - 70 + b, { size: 210, weight: 700, color: col }); ctx.restore(); }
 function worryScribble(x, y, T, a = 1) { ctx.save(); ctx.globalAlpha *= a; ctx.beginPath(); for (let i = 0; i < 30; i++) { const ang = i * 0.9 + T * 3, r = 40 + 18 * Math.sin(i * 1.7); const px = x + Math.cos(ang) * r * 1.6, py = y + Math.sin(ang) * r * 0.8; i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.lineWidth = 5; ctx.strokeStyle = '#6b6f78'; ctx.stroke(); ctx.restore(); }
+
+// ---------- PrayerSeed app (illustrated phone, for app-demo videos) ----------
+// Show ONLY real features: personalised prayers by child name/age/time of day (Morning, Midday, Night),
+// each with a Bible verse; bedtime stories (with audio narration on PrayerSeed+); child profiles;
+// family prayer streaks; home-screen widget; weekly virtue themes; prayer journal; milestones; sharing a child with a co-parent.
+// phone(x, y, s, screenFn): phone centred at (x, y); screenFn() draws in screen coords 0..292 x 0..632.
+function phone(x, y, s, screenFn, { tilt = 0 } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(tilt); ctx.scale(s, s); const oL = LW; LW = 5 / s;
+  ctx.save(); ctx.shadowColor = 'rgba(20,30,50,.35)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18; rr(-160, -330, 320, 660, 48); ctx.fillStyle = '#1a1f2b'; ctx.fill(); ctx.restore();
+  rr(-160, -330, 320, 660, 48); shape('#1a1f2b');
+  ctx.save(); rr(-146, -316, 292, 632, 36); ctx.clip(); ctx.translate(-146, -316); ctx.fillStyle = BRAND.cream; ctx.fillRect(0, 0, 292, 632); if (screenFn) screenFn(); ctx.restore();
+  rr(-46, -310, 92, 22, 11); ctx.fillStyle = '#1a1f2b'; ctx.fill();
+  LW = oL; ctx.restore();
+}
+function _wrap(str, maxW, font) { ctx.font = font; const out = []; let cur = ''; for (const w of str.split(' ')) { const t = cur ? cur + ' ' + w : w; if (ctx.measureText(t).width > maxW && cur) { out.push(cur); cur = w; } else cur = t; } if (cur) out.push(cur); return out; }
+function appTabBar(active = 1) {
+  ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 572, 292, 60); line(0, 572, 292, 572, 1, 'rgba(0,0,0,.08)');
+  ['Home', 'Pray', 'Stories', 'Children', 'Settings'].forEach((l, i) => { const x = 29 + i * 58.5, on = i === active; if (i === 1) { circle(x, 584, 22, BRAND.gold, 0); circle(x, 584, 7, '#fff', 0); } else circle(x, 590, 7, on ? BRAND.navy : '#b8bcc6', 0); text(l, x, 618, { size: 9, weight: 600, color: on ? BRAND.navy : '#8b92a0' }); });
+}
+// A personalised prayer screen. t = seconds since shown (lines reveal like the app's word-by-word fade-in).
+function appPrayerScreen(name, slot, prayer, verse, ref, t = 99) {
+  const g = ctx.createLinearGradient(0, 0, 292, 120); g.addColorStop(0, BRAND.navy); g.addColorStop(1, BRAND.navy2); ctx.fillStyle = g; ctx.fillRect(0, 0, 292, 130);
+  text(slot.toUpperCase() + ' PRAYER', 20, 56, { size: 12, weight: 700, color: BRAND.goldLight, align: 'left', spacing: '2px' });
+  text('For ' + name, 20, 92, { size: 26, weight: 700, family: 'Playfair Display', color: '#F0EDE8', align: 'left' });
+  const font = '500 15px "DM Sans"'; const lines = _wrap(prayer, 252, font); let y = 162;
+  lines.forEach((l, i) => { const a = clamp((t - i * 0.25) / 0.4); let x = 20; ctx.font = font; for (const w of l.split(' ')) { const isName = w.replace(/[^A-Za-z]/g, '') === name; text(w, x, y, { size: 15, weight: isName ? 700 : 500, color: isName ? BRAND.goldText : '#1A1A2E', align: 'left', alpha: a }); ctx.font = (isName ? '700' : '500') + ' 15px "DM Sans"'; x += ctx.measureText(w + ' ').width; } y += 25; });
+  y += 12; const va = clamp((t - lines.length * 0.25) / 0.5);
+  withAlpha(va, () => { rect(20, y - 4, 4, 70, BRAND.gold, 0); _wrap(verse, 236, 'italic 400 14px Lora').slice(0, 3).forEach((l, i) => text(l, 34, y + 10 + i * 20, { size: 14, weight: 400, family: 'Lora', italic: true, color: '#3a3a4a', align: 'left' })); text(ref, 34, y + 72, { size: 11, weight: 700, color: BRAND.goldText, align: 'left', spacing: '1px' }); });
+  withAlpha(clamp((t - lines.length * 0.25 - 0.5) / 0.4), () => { rr(20, 512, 252, 44, 12); const gg = ctx.createLinearGradient(20, 0, 272, 0); gg.addColorStop(0, BRAND.gold); gg.addColorStop(1, BRAND.goldLight); ctx.fillStyle = gg; ctx.fill(); text('Amen', 146, 534, { size: 16, weight: 700, color: '#fff' }); });
+  appTabBar(1);
+}
+// Home screen: greeting, daily verse card, three prayer slots for a child, streak ring.
+function appHomeScreen(name, streak, done = [true, true, false], verse = 'The Lord is my shepherd; I shall lack nothing.', ref = 'Psalm 23:1') {
+  text('Good evening', 20, 44, { size: 13, weight: 500, color: '#6B7280', align: 'left' }); text('Hello, Mum', 20, 70, { size: 24, weight: 700, family: 'Playfair Display', color: '#1A1A2E', align: 'left' });
+  rr(16, 92, 260, 120, 18); const g = ctx.createLinearGradient(16, 92, 276, 212); g.addColorStop(0, BRAND.navy); g.addColorStop(1, BRAND.navy2); ctx.fillStyle = g; ctx.fill();
+  text('VERSE OF THE DAY', 32, 116, { size: 10, weight: 700, color: BRAND.goldLight, align: 'left', spacing: '2px' });
+  _wrap(verse, 220, 'italic 400 15px Lora').slice(0, 3).forEach((l, i) => text(l, 32, 142 + i * 21, { size: 15, family: 'Lora', italic: true, weight: 400, color: '#F0EDE8', align: 'left' })); text(ref, 32, 198, { size: 10, weight: 700, color: BRAND.goldLight, align: 'left' });
+  rr(16, 228, 260, 150, 18); shape('#ffffff', 0); text(name + "'s prayers today", 32, 254, { size: 14, weight: 700, color: '#1A1A2E', align: 'left' });
+  ['Morning', 'Midday', 'Night'].forEach((l, i) => { const y = 286 + i * 30; circle(40, y, 9, done[i] ? BRAND.green : null, 2.5); text(l, 60, y, { size: 13, weight: 500, color: '#1A1A2E', align: 'left' }); text(done[i] ? 'Prayed' : 'Tonight', 258, y, { size: 11, weight: 600, color: done[i] ? BRAND.green : BRAND.goldText, align: 'right' }); });
+  rr(16, 394, 260, 160, 18); shape('#ffffff', 0); ctx.beginPath(); ctx.arc(90, 474, 46, 0, 7); ctx.lineWidth = 9; ctx.strokeStyle = '#efe7da'; ctx.stroke(); ctx.beginPath(); ctx.arc(90, 474, 46, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * Math.min(1, streak / 30)); ctx.strokeStyle = BRAND.gold; ctx.stroke();
+  text(String(streak), 90, 470, { size: 26, weight: 700, color: '#1A1A2E' }); text('days', 90, 494, { size: 11, weight: 500, color: '#6B7280' }); text('Family prayer', 160, 462, { size: 13, weight: 700, color: '#1A1A2E', align: 'left' }); text('streak', 160, 482, { size: 13, weight: 700, color: '#1A1A2E', align: 'left' });
+  appTabBar(0);
+}
+// Bedtime story screen with a night illustration and a narration play button.
+function appStoryScreen(title, firstLines, T = 0) {
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 292, 230); ctx.clip(); const g = ctx.createLinearGradient(0, 0, 0, 230); g.addColorStop(0, '#14284a'); g.addColorStop(1, BRAND.navy2); ctx.fillStyle = g; ctx.fillRect(0, 0, 292, 230);
+  for (const s of STARS.slice(0, 22)) circle(s.x % 292, s.y % 200, s.r * 0.8, '#fff8e0', 0); circle(220, 70, 26, '#fbf1cf', 0); ctx.beginPath(); ctx.arc(232, 62, 23, 0, 7); ctx.fillStyle = '#1c3460'; ctx.fill(); ctx.restore();
+  text('BEDTIME STORY', 20, 262, { size: 11, weight: 700, color: BRAND.goldText, align: 'left', spacing: '2px' });
+  _wrap(title, 252, '700 22px "Playfair Display"').slice(0, 2).forEach((l, i) => text(l, 20, 294 + i * 28, { size: 22, weight: 700, family: 'Playfair Display', color: '#1A1A2E', align: 'left' }));
+  _wrap(firstLines, 252, '400 14px "DM Sans"').slice(0, 5).forEach((l, i) => text(l, 20, 360 + i * 22, { size: 14, weight: 400, color: '#3a3a4a', align: 'left' }));
+  rr(20, 498, 252, 56, 16); shape(BRAND.navy, 0); circle(52, 526, 16, BRAND.gold, 0); poly([[47, 518], [47, 534], [60, 526]], '#fff', 0);
+  for (let i = 0; i < 22; i++) { const h = 6 + 14 * Math.abs(Math.sin(i * 1.3 + T * 4)); rr(82 + i * 8, 526 - h / 2, 4, h, 2); ctx.fillStyle = BRAND.goldLight; ctx.fill(); } appTabBar(2);
+}
+// Home-screen widget (daily verse), drawn at (x, y) top-left, size w x h.
+function verseWidget(x, y, w = 300, h = 150, verse = 'Be strong and courageous.', ref = 'Joshua 1:9') {
+  rr(x, y, w, h, 26); shape(BRAND.cream, 3); if (LOGO_IMG()) ctx.drawImage(LOGO_IMG(), x + w - 52, y + 14, 36, 36);
+  text('TODAY', x + 22, y + 32, { size: 13, weight: 700, color: BRAND.goldText, align: 'left', spacing: '2px' });
+  _wrap(verse, w - 44, 'italic 400 20px Lora').slice(0, 3).forEach((l, i) => text(l, x + 22, y + 66 + i * 26, { size: 20, family: 'Lora', italic: true, weight: 400, color: '#1A1A2E', align: 'left' }));
+  text(ref, x + 22, y + h - 18, { size: 12, weight: 700, color: BRAND.navy, align: 'left' });
+}
+function LOGO_IMG() { return (typeof LOGO !== 'undefined' && LOGO && LOGO.complete) ? LOGO : null; }
