@@ -1,0 +1,35 @@
+{
+ "title": "How to Pray With a Wriggly Toddler",
+ "format": "tip",
+ "cover": {"kicker": "Toddler prayer tip", "lines": ["How to pray with", "a wriggly toddler"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261223, "brightAt": "turn"},
+ "neg": ["counts.", "still?"],
+ "segments": [
+  {"id": "q", "text": "How do you pray with a toddler who just won't sit still?", "hl": ["pray", "toddler"], "gap": 0.7},
+  {"id": "mess", "text": "Hands together for two seconds... then off and away, under the table, giggling.", "hl": ["two", "seconds..."], "tag": "BEDTIME"},
+  {"id": "worry", "text": "And you start to wonder if it even counts.", "hl": ["wonder"], "gap": 0.6},
+  {"id": "turn", "text": "It does. A toddler's prayers can be short, loud and joyful.", "hl": ["short,", "loud", "joyful."], "gap": 0.5},
+  {"id": "try", "text": "Try this, in under a minute.", "hl": ["minute."], "tag": "TRY THIS", "gap": 0.3},
+  {"id": "s1", "text": "One: pray wherever they already are. On your lap, in the bath, in the car.", "hl": ["wherever"], "tag": "STEP 1"},
+  {"id": "s2", "text": "Two: keep it to three lines. Thank You. Please help. I love You.", "hl": ["three", "lines."], "tag": "STEP 2"},
+  {"id": "s3", "text": "Three: let them do the actions. A clap for thank you, a big hug for I love You.", "hl": ["clap", "hug"], "tag": "STEP 3", "gap": 0.6},
+  {"id": "why", "text": "Little ones learn by doing. You're showing them that talking to God is a happy thing.", "hl": ["doing.", "happy"], "gap": 0.6},
+  {"id": "jesus", "text": "When the disciples tried to turn children away, Jesus said:", "hl": ["Jesus"], "tag": "MARK 10"},
+  {"id": "verse", "text": "\"Allow the little children to come to me! Don't forbid them...\"", "say": "Allow the little children to come to me! Don't forbid them.", "hl": ["little", "children"], "gap": 1.0},
+  {"id": "action", "text": "So tonight, pray three wriggly lines together. It counts.", "hl": ["three", "counts."], "tag": "TONIGHT", "gap": 0.6},
+  {"id": "cta", "text": "Small prayers, every single day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "mess", "type": "pop", "offset": 1.6, "gain": 0.5},
+  {"at": "mess", "type": "whoosh", "offset": 2.4, "gain": 0.4},
+  {"at": "turn", "type": "sparkle", "offset": 0.4},
+  {"at": "s1", "type": "pop", "offset": 2.4, "gain": 0.5},
+  {"at": "s1", "type": "splash", "offset": 3.2, "gain": 0.4},
+  {"at": "s2", "type": "pop", "offset": 2.6, "gain": 0.5},
+  {"at": "s3", "type": "chime", "offset": 3.6, "gain": 0.6},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "action", "type": "sparkle", "offset": 1.4}
+ ]
+}

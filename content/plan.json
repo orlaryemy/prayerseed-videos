@@ -49,10 +49,13 @@
   },
   {
    "id": "wriggly-toddler",
-   "status": "todo",
+   "status": "done",
    "topic": "My toddler won't sit still for prayer. Short, joyful, 3-line prayers count; Jesus welcomed the little children.",
    "verse": "Mark 10:14",
-   "category": "tip"
+   "category": "tip",
+   "date": "2026-12-23",
+   "story": "stories/2026-12-23-wriggly-toddler",
+   "slot": "extra"
   },
   {
    "id": "teen-closed-door",

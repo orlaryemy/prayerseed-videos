@@ -9,8 +9,11 @@ and `content/captions.md` (caption + hashtags) before writing. Videos go out Mon
 
 ## Daily run (do all of it, in order, without asking questions)
 
-0. One video a day: if `content/plan.json` already has an item marked `done` with today's UK date, today's
-   video is already out (the owner may have asked for it early). Don't make or post another; reply in one line and stop.
+0. Post EVERY day (owner, 2026-12-23: "we need to be posting everyday"). The scheduled evening run always makes and
+   posts one video, Monday to Saturday. Skip it only if `content/plan.json` already has an item done with today's UK date
+   and `"slot": "evening"`. A video made earlier the same day at the owner's request (`"slot": "extra"`) does NOT replace
+   the evening post: make the next topic anyway, in folder `stories/YYYY-MM-DD-2-<slug>/`. When marking an item done
+   (step 6), set `"slot"`: `"evening"` for the scheduled run, `"extra"` for any other run.
 1. `bash setup.sh` (installs Python deps and downloads the voice model; ~1-2 min).
 2. Find today's format (UK weekday, `content/formats.md`), then pick the topic from `content/plan.json` (rules in its
    `_note`). Use the topic as a starting point; you write the video in that format's shape. Keep the plan topped up per its `_note`.

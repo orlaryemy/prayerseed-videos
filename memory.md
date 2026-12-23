@@ -7,6 +7,9 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 ## Owner's decisions (never change these without the owner asking)
 - Voice: Kokoro `am_michael`, speed 0.92. The owner rejected slower/deeper versions (onyx) as "too slow, worse".
 - Post Monday to Saturday at about 18:20 UK time, automatically, with no review step. No Sunday post.
+- 2026-12-23: Owner: "we need to be posting everyday". The evening post must ALWAYS go out (Mon-Sat). An early or
+  extra video never replaces it (CLAUDE.md step 0, plan items carry `slot`: evening|extra). On 23 Dec the owner asked
+  for two videos: one made at 01:40 (extra) and the usual evening one.
 - Five formats in a weekly rotation (content/formats.md): scripture, prayer, tip, story, prayer, app/story.
 - Hashtags: always #PrayerSeed plus the owner's list (content/captions.md).
 - The owner wants everything automated and the project to keep improving day after day.
@@ -24,6 +27,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
   new things on the account. Run experiments one or two at a time, log them below, judge them at Monday reviews.
 
 ## What works (creative)
+- 2026-12-23: First `tip` video (wriggly toddler): STEP 1-3 tags, inset circles for 'where' (lap/bath/car), numbered line
+  cards for the 3-line prayer. Reusable shape for tips.
 - 2026-12-22: Prayer format: a short relatable scene (child scared of the dark), then the prayer read slowly on a
   screenshot-friendly card that fills in line by line, then the verse, then "Save this prayer". Full prayer in the
   caption so people can copy it.
@@ -36,6 +41,9 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-23: Missed evening post on 22 Dec: the day's video went out at 01:19 (made early on request), so the 18:09
+  run's one-a-day guard skipped. Fixed with the `slot` rule in step 0. Check Buffer's sent posts if unsure what went out.
+- 2026-12-23: sofa(x, FLOOR) seat top is FLOOR-180: a person sitting on it needs y: FLOOR, sitH: ~172.
 - 2026-12-22: `bedWithChild(..., {sleeping:false})` draws NO eyes. Add them yourself (see awakeEyes() in
   stories/2026-12-22-scared-of-the-dark/scenes.js).
 - 2026-12-22: Mum sitting at x=380 next to a bed at x=430 covers the child's face; use x around 345.
@@ -62,6 +70,7 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
 - (none yet: first real review Monday 4 January 2027)
 
 ## Improvement log (one small improvement per run)
+- 2026-12-23: Posting-gap fix: step 0 now uses plan `slot` (evening|extra) so an early video can't cancel the evening post.
 - 2026-12-22: Lullaby music mood for bedtime stories (audio.py) and cover-title overlay (core.js `coverTitle`).
 - 2026-12-22: Added illustrated app screens to lib.js (phone, appPrayerScreen, appHomeScreen, appStoryScreen,
   verseWidget) for app-demo videos.
