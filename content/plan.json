@@ -82,10 +82,13 @@
   },
   {
    "id": "name-in-prayer",
-   "status": "todo",
+   "status": "done",
    "topic": "Why praying your child's NAME matters: God calls us by name. Parent writes a child's name on a prayer list for 18 years.",
    "verse": "Isaiah 43:1",
-   "category": "tip"
+   "category": "tip",
+   "date": "2026-12-23",
+   "story": "stories/2026-12-23-2-pray-by-name",
+   "slot": "evening"
   },
   {
    "id": "the-oak-and-the-acorn",

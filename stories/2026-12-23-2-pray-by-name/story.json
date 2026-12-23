@@ -1,0 +1,35 @@
+{
+ "title": "Pray for Your Children by Name",
+ "format": "tip",
+ "cover": {"kicker": "Prayer tip", "lines": ["Pray for your", "children by name"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 202612232, "brightAt": "turn"},
+ "neg": ["asleep.", "kids\"..."],
+ "segments": [
+  {"id": "q", "text": "Do you pray for your children by name?", "hl": ["by", "name?"], "gap": 0.7},
+  {"id": "mid", "text": "Most nights it's a quick \"bless the kids\"... and we're asleep.", "hl": ["quick"], "tag": "BEDTIME", "gap": 0.6},
+  {"id": "turn", "text": "But God doesn't just see \"the kids\". He knows each one by name.", "hl": ["each", "name."], "gap": 0.5},
+  {"id": "try", "text": "Try this tonight.", "hl": ["tonight."], "tag": "TRY THIS", "gap": 0.3},
+  {"id": "s1", "text": "One: write each child's name on a little card by your bed.", "hl": ["name"], "tag": "STEP 1"},
+  {"id": "s2", "text": "Two: say their name out loud, and pray one thing just for them.", "hl": ["out", "loud,", "one"], "tag": "STEP 2"},
+  {"id": "ex", "text": "\"Lord, give Sam courage at swimming tomorrow.\"", "say": "Lord, give Sam courage at swimming tomorrow.", "hl": ["Sam", "courage"], "gap": 0.6},
+  {"id": "s3", "text": "Three: in the morning, tell them. \"I prayed for you last night.\"", "hl": ["tell", "them."], "tag": "STEP 3", "gap": 0.6},
+  {"id": "why", "text": "When a child hears their name in your prayers, they learn: God knows me.", "hl": ["God", "knows", "me."], "gap": 0.6},
+  {"id": "vin", "text": "God says it Himself:", "hl": ["Himself:"], "tag": "ISAIAH 43"},
+  {"id": "verse", "text": "\"I have called you by your name. You are mine.\"", "say": "I have called you by your name. You are mine.", "hl": ["name.", "mine.\""], "gap": 1.0},
+  {"id": "action", "text": "So tonight, pray each name slowly. One child, one prayer.", "hl": ["each", "name"], "tag": "TONIGHT", "gap": 0.6},
+  {"id": "cta", "text": "Pray for each child by name, every day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "mid", "type": "wind", "offset": 1.5, "gain": 0.3},
+  {"at": "turn", "type": "sparkle", "offset": 1.8},
+  {"at": "s1", "type": "pop", "offset": 2.0, "gain": 0.5},
+  {"at": "s1", "type": "pop", "offset": 2.6, "gain": 0.5},
+  {"at": "s1", "type": "pop", "offset": 3.2, "gain": 0.5},
+  {"at": "ex", "type": "chime", "offset": 0.4, "gain": 0.6},
+  {"at": "s3", "type": "knock", "offset": 0.3, "gain": 0.3},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "action", "type": "sparkle", "offset": 1.4}
+ ]
+}

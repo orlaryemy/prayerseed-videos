@@ -41,6 +41,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-23: Keep cards, insets and speech bubbles off the window (wall windows sit around x 700-940, y 170-490 in
+  bedroom sets): place them at y 560-620. Three standing kids at zoom 1.0 look tiny; use zoom ~1.3 around the floor.
 - 2026-12-23: Missed evening post on 22 Dec: the day's video went out at 01:19 (made early on request), so the 18:09
   run's one-a-day guard skipped. Fixed with the `slot` rule in step 0. Check Buffer's sent posts if unsure what went out.
 - 2026-12-23: sofa(x, FLOOR) seat top is FLOOR-180: a person sitting on it needs y: FLOOR, sitH: ~172.
@@ -70,6 +72,8 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
 - (none yet: first real review Monday 4 January 2027)
 
 ## Improvement log (one small improvement per run)
+- 2026-12-23 (evening): reusable `nameCard()` (a handwritten name on a card, can glow) in the pray-by-name story;
+  candidate for lib.js if used again.
 - 2026-12-23: Posting-gap fix: step 0 now uses plan `slot` (evening|extra) so an early video can't cancel the evening post.
 - 2026-12-22: Lullaby music mood for bedtime stories (audio.py) and cover-title overlay (core.js `coverTitle`).
 - 2026-12-22: Added illustrated app screens to lib.js (phone, appPrayerScreen, appHomeScreen, appStoryScreen,
