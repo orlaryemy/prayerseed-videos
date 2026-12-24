@@ -5,7 +5,7 @@
 # Needs the orlaryemy/prayerseed-web repo attached to the session (add_repo, push access).
 set -euo pipefail
 STORY=${1%/}; SLUG=$2; AT=${3:-5}
-WEB=${WEB:-$HOME/prayerseed-web}
+WEB=${WEB:-$( [ -d /home/user/prayerseed-web/.git ] && echo /home/user/prayerseed-web || echo $HOME/prayerseed-web )}
 [ -d "$WEB/.git" ] || git clone -q https://github.com/orlaryemy/prayerseed-web "$WEB"
 cd "$WEB" && git pull -q --rebase origin main && cd - >/dev/null
 [ -f "$WEB/content/prayers/$SLUG.html" ] || { echo "write $WEB/content/prayers/$SLUG.html first"; exit 1; }

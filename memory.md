@@ -43,6 +43,7 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-24: The site repo is cloned at /home/user/prayerseed-web ($HOME is /root): web_page.sh now finds it there.
 - 2026-12-24: Arms above ~1.8 rad (raised) cover the face in side view; use 1.3-1.7 for awe or praise poses.
   verseCard at y 130 sits on the tag pill; use y >= 190 when the scene has a tag.
 - 2026-12-23: Keep cards, insets and speech bubbles off the window (wall windows sit around x 700-940, y 170-490 in
