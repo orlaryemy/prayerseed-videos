@@ -404,6 +404,18 @@
    "category": "app",
    "topic": "Remember what God has done: a parent writes answered prayers in the PrayerSeed journal and reads them years later.",
    "verse": ""
+  },
+  {
+   "id": "nativity-christmas-eve",
+   "status": "done",
+   "after": "2026-12-23",
+   "by": "2026-12-24",
+   "category": "story",
+   "topic": "Christmas Eve bedtime story: the night Jesus was born (Luke 2), with a goodnight prayer.",
+   "verse": "Luke 2:10-11",
+   "date": "2026-12-24",
+   "story": "stories/2026-12-24-christmas-eve-nativity",
+   "slot": "evening"
   }
  ]
 }

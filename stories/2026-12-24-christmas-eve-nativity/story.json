@@ -1,0 +1,36 @@
+{
+ "title": "The Night Jesus Was Born: A Christmas Eve Bedtime Story",
+ "format": "story",
+ "cover": {"kicker": "Christmas Eve bedtime story", "lines": ["The night Jesus", "was born"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261224, "brightAt": "s6"},
+ "neg": ["full.", "terrified."],
+ "segments": [
+  {"id": "q", "text": "A Christmas Eve bedtime story: the night Jesus was born.", "hl": ["Christmas", "Jesus"], "gap": 0.8},
+  {"id": "s1", "text": "Long ago, Mary and Joseph made a long journey to a little town called Bethlehem.", "hl": ["Bethlehem."], "tag": "BETHLEHEM"},
+  {"id": "s2", "text": "The town was full. There was no room for them in the inn.", "hl": ["no", "room"], "gap": 0.6},
+  {"id": "s3", "text": "And there, that night, Mary's baby boy was born.", "hl": ["baby", "boy"], "gap": 0.5},
+  {"id": "s4", "text": "She wrapped him in cloths, and laid him in a manger, where the animals ate.", "hl": ["manger,"], "gap": 0.8},
+  {"id": "s5", "text": "Out on the hills nearby, shepherds were keeping watch over their sheep.", "hl": ["shepherds"], "tag": "THE SHEPHERDS"},
+  {"id": "s6", "text": "Suddenly an angel of the Lord stood by them, and God's glory shone all around.", "hl": ["angel", "glory"]},
+  {"id": "s7", "text": "The shepherds were terrified. But the angel said:", "hl": ["angel"], "gap": 0.4},
+  {"id": "v1", "text": "\"Don't be afraid, for behold, I bring you good news of great joy...", "hl": ["great", "joy..."], "tag": "LUKE 2"},
+  {"id": "v2", "text": "For there is born to you today, in David's city, a Savior, who is Christ the Lord.\"", "hl": ["Savior,", "Christ"], "gap": 1.0},
+  {"id": "s8", "text": "Then the sky was filled with angels, praising God.", "hl": ["praising", "God."], "gap": 0.5},
+  {"id": "s9", "text": "The shepherds hurried to Bethlehem, and found the baby, lying in the manger.", "hl": ["found"], "gap": 0.8},
+  {"id": "mean", "text": "That baby was Jesus: God's love, come to be with us. The very first Christmas gift.", "hl": ["Jesus:", "gift."], "tag": "WHAT IT MEANS", "gap": 0.8},
+  {"id": "p1", "text": "Let's pray. \"Thank You, God, for baby Jesus, the best gift of all.", "say": "Let's pray. Thank You, God, for baby Jesus, the best gift of all.", "hl": ["best", "gift"], "tag": "GOODNIGHT PRAYER"},
+  {"id": "p2", "text": "Help me love Him tonight, and always. Amen.\"", "say": "Help me love Him tonight, and always. Amen.", "hl": ["Amen.\""], "gap": 0.8},
+  {"id": "night", "text": "Goodnight, little one. Happy Christmas.", "hl": ["Happy", "Christmas."], "gap": 0.8},
+  {"id": "cta", "text": "Bible bedtime stories for your family, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "s1", "type": "wind", "offset": 0.5, "gain": 0.3},
+  {"at": "s3", "type": "chime", "offset": 1.4, "gain": 0.5},
+  {"at": "s6", "type": "sparkle", "offset": 0.6},
+  {"at": "v1", "type": "page", "offset": 0.1},
+  {"at": "s8", "type": "sparkle", "offset": 0.8},
+  {"at": "p2", "type": "chime", "offset": 2.0, "gain": 0.5}
+ ]
+}

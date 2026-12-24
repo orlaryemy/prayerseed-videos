@@ -27,6 +27,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
   new things on the account. Run experiments one or two at a time, log them below, judge them at Monday reviews.
 
 ## What works (creative)
+- 2026-12-24: Nativity bedtime story (Luke 2) drew well with new scene helpers: star(), stable(), manger(), sheep(),
+  angel(), campfire() in stories/2026-12-24-christmas-eve-nativity/scenes.js. Reuse them for Easter or other Bible stories.
 - 2026-12-23: First `tip` video (wriggly toddler): STEP 1-3 tags, inset circles for 'where' (lap/bath/car), numbered line
   cards for the 3-line prayer. Reusable shape for tips.
 - 2026-12-22: Prayer format: a short relatable scene (child scared of the dark), then the prayer read slowly on a
@@ -41,6 +43,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-24: Arms above ~1.8 rad (raised) cover the face in side view; use 1.3-1.7 for awe or praise poses.
+  verseCard at y 130 sits on the tag pill; use y >= 190 when the scene has a tag.
 - 2026-12-23: Keep cards, insets and speech bubbles off the window (wall windows sit around x 700-940, y 170-490 in
   bedroom sets): place them at y 560-620. Three standing kids at zoom 1.0 look tiny; use zoom ~1.3 around the floor.
 - 2026-12-23: Missed evening post on 22 Dec: the day's video went out at 01:19 (made early on request), so the 18:09
@@ -72,6 +76,8 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
 - (none yet: first real review Monday 4 January 2027)
 
 ## Improvement log (one small improvement per run)
+- 2026-12-24: Robed Bible-character looks (Mary, Joseph, shepherds, angel) built from presets, plus sheep and angel helpers
+  (ideas backlog item); move into lib.js when a second Bible story needs them.
 - 2026-12-23 (evening): reusable `nameCard()` (a handwritten name on a card, can glow) in the pray-by-name story;
   candidate for lib.js if used again.
 - 2026-12-23: Posting-gap fix: step 0 now uses plan `slot` (evening|extra) so an early video can't cancel the evening post.
