@@ -1,3 +1,4 @@
+- [2026-12-24-christmas-eve-nativity.mp4](videos/2026-12-24-christmas-eve-nativity.mp4) · The Night Jesus Was Born: A Christmas Eve Bedtime Story · [caption](videos/2026-12-24-christmas-eve-nativity.txt)
 - [2026-12-23-2-pray-by-name.mp4](videos/2026-12-23-2-pray-by-name.mp4) · Pray for Your Children by Name · [caption](videos/2026-12-23-2-pray-by-name.txt)
 - [2026-12-23-wriggly-toddler.mp4](videos/2026-12-23-wriggly-toddler.mp4) · How to Pray With a Wriggly Toddler · [caption](videos/2026-12-23-wriggly-toddler.txt)
 - [2026-12-22-scared-of-the-dark.mp4](videos/2026-12-22-scared-of-the-dark.mp4) · A Prayer for When They're Scared of the Dark · [caption](videos/2026-12-22-scared-of-the-dark.txt)
