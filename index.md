@@ -1,3 +1,4 @@
+- [2026-12-25-christmas-prayer.mp4](videos/2026-12-25-christmas-prayer.mp4) · A Christmas Prayer for Your Children · [caption](videos/2026-12-25-christmas-prayer.txt)
 - [2026-12-24-christmas-eve-nativity.mp4](videos/2026-12-24-christmas-eve-nativity.mp4) · The Night Jesus Was Born: A Christmas Eve Bedtime Story · [caption](videos/2026-12-24-christmas-eve-nativity.txt)
 - [2026-12-23-2-pray-by-name.mp4](videos/2026-12-23-2-pray-by-name.mp4) · Pray for Your Children by Name · [caption](videos/2026-12-23-2-pray-by-name.txt)
 - [2026-12-23-wriggly-toddler.mp4](videos/2026-12-23-wriggly-toddler.mp4) · How to Pray With a Wriggly Toddler · [caption](videos/2026-12-23-wriggly-toddler.txt)
