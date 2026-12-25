@@ -416,6 +416,18 @@
    "date": "2026-12-24",
    "story": "stories/2026-12-24-christmas-eve-nativity",
    "slot": "evening"
+  },
+  {
+   "id": "christmas-day-prayer",
+   "status": "done",
+   "after": "2026-12-24",
+   "by": "2026-12-25",
+   "category": "prayer",
+   "topic": "A Christmas prayer to pray over your children on Christmas night.",
+   "verse": "2 Corinthians 9:15",
+   "date": "2026-12-25",
+   "story": "stories/2026-12-25-christmas-prayer",
+   "slot": "evening"
   }
  ]
 }

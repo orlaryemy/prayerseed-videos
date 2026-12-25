@@ -43,6 +43,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-25: Four people on one sofa: space them about 110-140 px apart and keep parents' armF <= 1.0, or arms and legs
+  pile onto the children. Don't lay a 'blanket' rectangle over sitting children: it hides them.
 - 2026-12-24: The site repo is cloned at /home/user/prayerseed-web ($HOME is /root): web_page.sh now finds it there.
 - 2026-12-24: Arms above ~1.8 rad (raised) cover the face in side view; use 1.3-1.7 for awe or praise poses.
   verseCard at y 130 sits on the tag pill; use y >= 190 when the scene has a tag.
@@ -77,6 +79,7 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
 - (none yet: first real review Monday 4 January 2027)
 
 ## Improvement log (one small improvement per run)
+- 2026-12-25: Christmas set pieces (xmasTree, present, paperBits, snowfall) in the Christmas-prayer story; reuse next December.
 - 2026-12-24: Robed Bible-character looks (Mary, Joseph, shepherds, angel) built from presets, plus sheep and angel helpers
   (ideas backlog item); move into lib.js when a second Bible story needs them.
 - 2026-12-23 (evening): reusable `nameCard()` (a handwritten name on a card, can glow) in the pray-by-name story;

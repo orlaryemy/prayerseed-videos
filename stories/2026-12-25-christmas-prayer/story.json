@@ -1,0 +1,31 @@
+{
+ "title": "A Christmas Prayer for Your Children",
+ "format": "prayer",
+ "cover": {"kicker": "Christmas prayer", "lines": ["A Christmas prayer", "for your children"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261225, "brightAt": "p1"},
+ "neg": [],
+ "segments": [
+  {"id": "q", "text": "A Christmas prayer to pray over your children tonight.", "hl": ["Christmas", "prayer"], "gap": 0.7},
+  {"id": "sc1", "text": "Paper everywhere. New toys on the floor. Sleepy children on the sofa.", "hl": ["Sleepy"], "tag": "CHRISTMAS NIGHT"},
+  {"id": "sc2", "text": "Before the day ends, gather them close, and pray.", "hl": ["gather", "pray."], "gap": 0.8},
+  {"id": "p1", "text": "\"Father, thank You for Christmas, and for Jesus, Your greatest gift.", "hl": ["Jesus,", "greatest"], "tag": "SAVE THIS PRAYER"},
+  {"id": "p2", "text": "Thank You for every laugh today, and everyone around our table.", "hl": ["laugh"]},
+  {"id": "p3", "text": "As the presents are put away, let the joy stay in our hearts.", "hl": ["joy", "stay"]},
+  {"id": "p4", "text": "Help my children know that Jesus came for them.", "hl": ["came", "them."]},
+  {"id": "p5", "text": "Fill our home with Your peace, this year and every year.", "hl": ["peace,"]},
+  {"id": "p6", "text": "In Jesus' name, Amen.\"", "say": "In Jesus' name. Amen.", "hl": ["Amen.\""], "gap": 1.0},
+  {"id": "verse", "text": "\"Now thanks be to God for his unspeakable gift!\"", "say": "Now thanks be to God for his unspeakable gift!", "hl": ["unspeakable", "gift!\""], "tag": "2 CORINTHIANS 9", "gap": 1.0},
+  {"id": "action", "text": "Save this prayer, and pray it over them tonight. Happy Christmas.", "hl": ["Save", "Christmas."], "tag": "TONIGHT", "gap": 0.6},
+  {"id": "cta", "text": "A prayer for your children every day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "sc1", "type": "pop", "offset": 0.6, "gain": 0.4},
+  {"at": "p1", "type": "chime", "offset": 1.2, "gain": 0.6},
+  {"at": "p4", "type": "sparkle", "offset": 1.5},
+  {"at": "p6", "type": "chime", "offset": 1.0, "gain": 0.6},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "action", "type": "sparkle", "offset": 1.5}
+ ]
+}
