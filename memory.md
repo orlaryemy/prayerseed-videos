@@ -27,6 +27,9 @@ just pile them up. Newest learnings at the top of each section. Date every entry
   new things on the account. Run experiments one or two at a time, log them below, judge them at Monday reviews.
 
 ## What works (creative)
+- 2026-12-26: First `app` demo: problem (blank mind at bedtime) -> phone screens (Night prayer by name, home screen
+  with Morning/Midday/Night, verse highlighted, three phones for three children) -> child asleep hearing her name.
+  Keep the in-app prayer text matched to its slot (no 'as they sleep' on a Morning prayer).
 - 2026-12-24: Nativity bedtime story (Luke 2) drew well with new scene helpers: star(), stable(), manger(), sheep(),
   angel(), campfire() in stories/2026-12-24-christmas-eve-nativity/scenes.js. Reuse them for Easter or other Bible stories.
 - 2026-12-23: First `tip` video (wriggly toddler): STEP 1-3 tags, inset circles for 'where' (lap/bath/car), numbered line
@@ -43,6 +46,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-26: An app video with 9 short segments came out at 40 s (under the 45 s minimum); aim for 11+ segments / 140+ words.
+  JS regex flags must touch the slash (`/x/g`, not `/x/ g`), or the whole scenes.js fails to load (PAGE ERROR).
 - 2026-12-25: Four people on one sofa: space them about 110-140 px apart and keep parents' armF <= 1.0, or arms and legs
   pile onto the children. Don't lay a 'blanket' rectangle over sitting children: it hides them.
 - 2026-12-24: The site repo is cloned at /home/user/prayerseed-web ($HOME is /root): web_page.sh now finds it there.
@@ -79,6 +84,7 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
 - (none yet: first real review Monday 4 January 2027)
 
 ## Improvement log (one small improvement per run)
+- 2026-12-26: Verse highlight box on the app prayer screen is now positioned from the wrapped prayer length (no misalignment).
 - 2026-12-25: Christmas set pieces (xmasTree, present, paperBits, snowfall) in the Christmas-prayer story; reuse next December.
 - 2026-12-24: Robed Bible-character looks (Mary, Joseph, shepherds, angel) built from presets, plus sheep and angel helpers
   (ideas backlog item); move into lib.js when a second Bible story needs them.

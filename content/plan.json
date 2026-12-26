@@ -365,10 +365,13 @@
   },
   {
    "id": "app-name-prayer",
-   "status": "todo",
+   "status": "done",
    "category": "app",
    "topic": "\"I never know what to pray for my kids\": a mum opens PrayerSeed and gets a Night prayer written for her daughter by name, with a verse.",
-   "verse": ""
+   "verse": "",
+   "date": "2026-12-26",
+   "story": "stories/2026-12-26-app-name-prayer",
+   "slot": "evening"
   },
   {
    "id": "app-bedtime-story",

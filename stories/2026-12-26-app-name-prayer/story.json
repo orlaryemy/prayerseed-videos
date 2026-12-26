@@ -1,0 +1,166 @@
+{
+ "title": "When You Don't Know What to Pray for Your Child",
+ "format": "app",
+ "cover": {
+  "kicker": "For tired parents",
+  "lines": [
+   "Don't know what",
+   "to pray tonight?"
+  ]
+ },
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {
+  "seed": 20261226,
+  "brightAt": "s1"
+ },
+ "neg": [
+  "blank.",
+  "that's",
+  "it."
+ ],
+ "segments": [
+  {
+   "id": "q",
+   "text": "Ever sat on your child's bed at night, and not known what to pray?",
+   "hl": [
+    "what",
+    "pray?"
+   ],
+   "gap": 0.7
+  },
+  {
+   "id": "sc1",
+   "text": "You're tired. Your mind goes blank. \"Bless Maya...\" and that's it.",
+   "hl": [
+    "tired."
+   ],
+   "tag": "BEDTIME",
+   "gap": 0.6
+  },
+  {
+   "id": "sc2",
+   "text": "That's exactly why PrayerSeed exists.",
+   "hl": [
+    "PrayerSeed"
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "s1",
+   "text": "Open the app, and tonight's prayer is ready, written for your child by name.",
+   "hl": [
+    "by",
+    "name."
+   ],
+   "tag": "NIGHT PRAYER"
+  },
+  {
+   "id": "s2",
+   "text": "It's shaped for their age, and for the time of day: Morning, Midday or Night.",
+   "hl": [
+    "Morning,",
+    "Midday",
+    "Night."
+   ],
+   "tag": "EVERY DAY"
+  },
+  {
+   "id": "s3",
+   "text": "And every prayer rests on a verse from the Bible.",
+   "hl": [
+    "verse"
+   ],
+   "tag": "ROOTED IN SCRIPTURE",
+   "gap": 0.4
+  },
+  {
+   "id": "s4",
+   "text": "Add each of your children, and there's a prayer for every one of them, by name.",
+   "hl": [
+    "each",
+    "every"
+   ],
+   "tag": "EVERY CHILD",
+   "gap": 0.6
+  },
+  {
+   "id": "pray",
+   "text": "So you read it slowly over her, and you mean every word.",
+   "hl": [
+    "slowly"
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "moment",
+   "text": "And she falls asleep hearing her own name in a prayer.",
+   "hl": [
+    "her",
+    "own",
+    "name"
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "morning",
+   "text": "And in the morning, there's a new prayer waiting, just for her.",
+   "hl": [
+    "new",
+    "prayer"
+   ],
+   "tag": "MORNING",
+   "gap": 0.8
+  },
+  {
+   "id": "cta",
+   "text": "PrayerSeed is free to download. Start tonight.",
+   "hl": [
+    "PrayerSeed",
+    "free"
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "at": "sc1",
+   "type": "wind",
+   "offset": 1.2,
+   "gain": 0.3
+  },
+  {
+   "at": "sc2",
+   "type": "chime",
+   "offset": 0.3,
+   "gain": 0.6
+  },
+  {
+   "at": "s1",
+   "type": "pop",
+   "offset": 0.4,
+   "gain": 0.5
+  },
+  {
+   "at": "s2",
+   "type": "pop",
+   "offset": 3.0,
+   "gain": 0.4
+  },
+  {
+   "at": "s3",
+   "type": "sparkle",
+   "offset": 1.2
+  },
+  {
+   "at": "moment",
+   "type": "sparkle",
+   "offset": 1.4
+  },
+  {
+   "at": "s4",
+   "type": "pop",
+   "offset": 1.6,
+   "gain": 0.4
+  }
+ ]
+}
