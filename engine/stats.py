@@ -13,12 +13,17 @@ q = '''query($o: OrganizationId!) { posts(first: 60, input: { organizationId: $o
   edges { node { id text sentAt externalLink channelService metrics { type value } } } } }'''
 posts = [e['node'] for e in gql(q, {'o': org})['posts']['edges'] if e['node']['channelService'] == 'tiktok']
 plan = json.load(open('content/plan.json'))['items']
+def _norm(t): return re.sub(r'[^a-z0-9]', '', t.lower())
 def category(text):
-    first = text.strip().splitlines()[0][:60] if text else ''
+    # match the post to its story by the caption's first line (normalised; TikTok may join lines with spaces);
+    # the format comes from story.json's "format" when set, else the plan item's category
+    first = text.strip().splitlines()[0] if text else ''
     for i in plan:
         cap = os.path.join(i.get('story', ''), 'caption.txt')
-        if i.get('story') and os.path.exists(cap) and open(cap).read().strip().splitlines()[0][:60] == first:
-            return i.get('category', '?'), i['id']
+        if i.get('story') and os.path.exists(cap) and _norm(text or '').startswith(_norm(open(cap).read().strip().splitlines()[0])):
+            sj = os.path.join(i['story'], 'story.json')
+            fmt = json.load(open(sj)).get('format') if os.path.exists(sj) else None
+            return fmt or i.get('category', '?'), i['id']
     return '?', first[:30]
 rows = []
 for p in sorted(posts, key=lambda p: p['sentAt'] or ''):

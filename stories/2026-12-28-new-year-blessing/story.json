@@ -1,0 +1,30 @@
+{
+ "title": "A New Year Blessing to Speak Over Your Child",
+ "format": "scripture",
+ "cover": {"kicker": "New Year blessing", "lines": ["A blessing to speak", "over your child"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261228, "brightAt": "v1"},
+ "neg": [],
+ "segments": [
+  {"id": "q", "text": "As a new year begins, here's a blessing to speak over your child tonight.", "hl": ["new", "year", "blessing"], "gap": 0.7},
+  {"id": "sc1", "text": "It's one of the oldest blessings in the Bible. God gave it to bless His people.", "hl": ["oldest", "blessings"], "tag": "NUMBERS 6"},
+  {"id": "sc2", "text": "Put a hand on their head, and say it slowly.", "hl": ["hand", "slowly."], "gap": 0.8},
+  {"id": "v1", "text": "\"Yahweh bless you, and keep you.", "say": "Yahweh bless you, and keep you.", "hl": ["bless", "keep"], "tag": "SAVE THIS BLESSING", "gap": 0.7},
+  {"id": "v2", "text": "Yahweh make his face to shine on you, and be gracious to you.", "hl": ["shine", "gracious"], "gap": 0.7},
+  {"id": "v3", "text": "Yahweh lift up his face toward you, and give you peace.\"", "say": "Yahweh lift up his face toward you, and give you peace.", "hl": ["peace.\""], "gap": 1.1},
+  {"id": "m1", "text": "Kept. Smiled on. Given peace. That's what God wants for your child this year.", "hl": ["Kept.", "Smiled", "peace."], "tag": "WHAT IT MEANS"},
+  {"id": "m2", "text": "Whatever 2027 brings, they can walk into it blessed.", "hl": ["blessed."], "gap": 0.6},
+  {"id": "m3", "text": "Say it every night this week, and listen for them saying it back.", "hl": ["every", "night"], "tag": "TRY THIS", "gap": 0.6},
+  {"id": "bless", "text": "And to you, tired parent: may the Lord bless you and keep you too.", "hl": ["you", "too."], "gap": 0.8},
+  {"id": "cta", "text": "Bless your children every day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "q", "type": "pop", "offset": 2.0, "gain": 0.3},
+  {"at": "sc1", "type": "page", "offset": 0.4},
+  {"at": "v1", "type": "chime", "offset": 0.3, "gain": 0.6},
+  {"at": "v3", "type": "chime", "offset": 2.6, "gain": 0.6},
+  {"at": "m2", "type": "sparkle", "offset": 0.8},
+  {"at": "bless", "type": "sparkle", "offset": 1.5}
+ ]
+}

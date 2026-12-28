@@ -22,12 +22,15 @@
   },
   {
    "id": "new-year-blessing",
-   "status": "todo",
+   "status": "done",
    "after": "2026-12-27",
    "by": "2027-01-01",
    "topic": "New Year: speak a blessing over your child for 2027, line by line (Numbers 6:24-26 as a bedtime blessing).",
    "verse": "Numbers 6:24-26",
-   "category": "scripture"
+   "category": "scripture",
+   "date": "2026-12-28",
+   "story": "stories/2026-12-28-new-year-blessing",
+   "slot": "evening"
   },
   {
    "id": "back-to-school-jan",
