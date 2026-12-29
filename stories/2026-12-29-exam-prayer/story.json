@@ -1,0 +1,32 @@
+{
+ "title": "A Prayer for Your Child Before an Exam",
+ "format": "prayer",
+ "cover": {"kicker": "Exam prayer", "lines": ["A prayer for your", "child before exams"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261229, "brightAt": "p1"},
+ "neg": ["knot", "racing"],
+ "segments": [
+  {"id": "q", "text": "A prayer for your child before an exam.", "hl": ["prayer", "exam."], "gap": 0.7},
+  {"id": "sc1", "text": "Revision notes everywhere. A knot in their stomach. Tomorrow is the big day.", "hl": ["Tomorrow"], "tag": "THE NIGHT BEFORE"},
+  {"id": "sc2", "text": "So sit with them for a moment, and pray.", "hl": ["pray."], "gap": 0.8},
+  {"id": "p1", "text": "\"Lord, thank You that You know every question before it's asked.", "hl": ["every", "question"], "tag": "SAVE THIS PRAYER"},
+  {"id": "p2", "text": "Calm my child's racing mind. Help them remember what they've learned.", "hl": ["Calm", "remember"]},
+  {"id": "p3", "text": "Give them clear thoughts, steady hands and a peaceful heart.", "hl": ["clear", "peaceful"]},
+  {"id": "p4", "text": "Whatever the result, remind them they are loved, not graded.", "hl": ["loved,"]},
+  {"id": "p5", "text": "Let Your peace guard their heart and their mind.", "hl": ["peace", "guard"]},
+  {"id": "p6", "text": "In Jesus' name, Amen.\"", "say": "In Jesus' name. Amen.", "hl": ["Amen.\""], "gap": 1.0},
+  {"id": "verse", "text": "\"And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.\"", "say": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.", "hl": ["peace", "guard"], "tag": "PHILIPPIANS 4", "gap": 1.0},
+  {"id": "action", "text": "Save this, and pray it with them the night before.", "hl": ["Save", "night"], "tag": "TONIGHT", "gap": 0.6},
+  {"id": "cta", "text": "A prayer for every big day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "sc1", "type": "page", "offset": 0.4},
+  {"at": "sc1", "type": "heartbeat", "offset": 2.4, "gain": 0.4},
+  {"at": "p1", "type": "chime", "offset": 1.2, "gain": 0.6},
+  {"at": "p4", "type": "sparkle", "offset": 1.5},
+  {"at": "p6", "type": "chime", "offset": 1.0, "gain": 0.6},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "action", "type": "sparkle", "offset": 1.4}
+ ]
+}

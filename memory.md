@@ -46,6 +46,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-29: `thoughtBubble(x, y, w, h, drawFn)` takes a draw function, not text. `chair()` seat is at floor-100: use sitH ~104
+  for someone sitting on it (150 makes them float and look taller than a standing adult).
 - 2026-12-28: At zoom 1.25 around cy 760 the top ~290 px is off screen: wall props (calendar) need y >= 320.
 - 2026-12-26: An app video with 9 short segments came out at 40 s (under the 45 s minimum); aim for 11+ segments / 140+ words.
   JS regex flags must touch the slash (`/x/g`, not `/x/ g`), or the whole scenes.js fails to load (PAGE ERROR).
@@ -86,6 +88,7 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
   (75 s). Nothing changed yet; judge from ~200 views/post.
 
 ## Improvement log (one small improvement per run)
+- 2026-12-29: New desk/study set (table + revision notes + desk lamp) with a parent's hand on the child's shoulder; reusable for homework/exam topics.
 - 2026-12-28: stats.py matches posts to stories by normalised caption prefix (TikTok joins lines) and uses story.json format.
 - 2026-12-26: Verse highlight box on the app prayer screen is now positioned from the wrapped prayer length (no misalignment).
 - 2026-12-25: Christmas set pieces (xmasTree, present, paperBits, snowfall) in the Christmas-prayer story; reuse next December.

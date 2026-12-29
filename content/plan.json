@@ -102,10 +102,13 @@
   },
   {
    "id": "exam-stress",
-   "status": "todo",
+   "status": "done",
    "topic": "Before an exam: a prayer for a stressed child - peace that guards hearts and minds.",
    "verse": "Philippians 4:6-7",
-   "category": "prayer"
+   "category": "prayer",
+   "date": "2026-12-29",
+   "story": "stories/2026-12-29-exam-prayer",
+   "slot": "evening"
   },
   {
    "id": "prodigal-light",
