@@ -46,6 +46,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-29: Re-running web_page.sh once failed with 'Error opening input file stories/.../final.mp4'; passing the absolute
+  story path fixed it. Use the absolute path when re-running.
 - 2026-12-29: `thoughtBubble(x, y, w, h, drawFn)` takes a draw function, not text. `chair()` seat is at floor-100: use sitH ~104
   for someone sitting on it (150 makes them float and look taller than a standing adult).
 - 2026-12-28: At zoom 1.25 around cy 760 the top ~290 px is off screen: wall props (calendar) need y >= 320.
