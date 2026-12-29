@@ -1,3 +1,4 @@
+- [2026-12-29-exam-prayer.mp4](videos/2026-12-29-exam-prayer.mp4) · A Prayer for Your Child Before an Exam · [caption](videos/2026-12-29-exam-prayer.txt)
 - [2026-12-28-new-year-blessing.mp4](videos/2026-12-28-new-year-blessing.mp4) · A New Year Blessing to Speak Over Your Child · [caption](videos/2026-12-28-new-year-blessing.txt)
 - [2026-12-26-app-name-prayer.mp4](videos/2026-12-26-app-name-prayer.mp4) · When You Don't Know What to Pray for Your Child · [caption](videos/2026-12-26-app-name-prayer.txt)
 - [2026-12-25-christmas-prayer.mp4](videos/2026-12-25-christmas-prayer.mp4) · A Christmas Prayer for Your Children · [caption](videos/2026-12-25-christmas-prayer.txt)
