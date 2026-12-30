@@ -126,10 +126,13 @@
   },
   {
    "id": "the-wall-of-stones",
-   "status": "todo",
+   "status": "done",
    "topic": "Joshua's memorial stones: keep a jar of answered prayers so your kids can see God's faithfulness. Family makes a 'stones jar'.",
    "verse": "Joshua 4:6-7",
-   "category": "tip"
+   "category": "tip",
+   "date": "2026-12-30",
+   "story": "stories/2026-12-30-prayer-stones-jar",
+   "slot": "evening"
   },
   {
    "id": "school-gate",

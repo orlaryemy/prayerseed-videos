@@ -46,6 +46,9 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2026-12-30: Only the bundled fonts work (DM Sans, Lora, Playfair Display); 'Caveat' is not loaded. `sparkles(cx, cy, w, h, T, n, seed)`
+  needs a box size. `mountains()` in beige reads as pyramids: use green `hill()` for Bible-land scenes unless Egypt is meant.
+  People at x 150/940 are cut off at zoom 1.15; at zoom ~1.05 keep them at x 250-840.
 - 2026-12-29: Re-running web_page.sh once failed with 'Error opening input file stories/.../final.mp4'; passing the absolute
   story path fixed it. Use the absolute path when re-running.
 - 2026-12-29: `thoughtBubble(x, y, w, h, drawFn)` takes a draw function, not text. `chair()` seat is at floor-100: use sitH ~104
@@ -90,6 +93,7 @@ changed, how to judge it, and the verdict. Keep what works (move it to "What wor
   (75 s). Nothing changed yet; judge from ~200 views/post.
 
 ## Improvement log (one small improvement per run)
+- 2026-12-30: `stone()` and glass `jar()` helpers (labelled pebbles that stack in the jar); reusable for gratitude-jar/answered-prayer topics.
 - 2026-12-29: New desk/study set (table + revision notes + desk lamp) with a parent's hand on the child's shoulder; reusable for homework/exam topics.
 - 2026-12-28: stats.py matches posts to stories by normalised caption prefix (TikTok joins lines) and uses story.json format.
 - 2026-12-26: Verse highlight box on the app prayer screen is now positioned from the wrapped prayer length (no misalignment).

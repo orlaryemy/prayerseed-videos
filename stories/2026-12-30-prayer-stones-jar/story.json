@@ -1,0 +1,34 @@
+{
+ "title": "Make a Prayer Stones Jar with Your Kids",
+ "format": "tip",
+ "cover": {"kicker": "Prayer tip", "lines": ["Make a prayer", "stones jar"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261230, "brightAt": "try"},
+ "neg": ["forget"],
+ "segments": [
+  {"id": "q", "text": "Will your kids remember the prayers God answered?", "hl": ["remember", "answered?"], "gap": 0.7},
+  {"id": "mid", "text": "We pray for so much. But when the answer comes, we often forget to say so.", "hl": ["forget"], "tag": "BUSY LIFE", "gap": 0.6},
+  {"id": "turn", "text": "In the Bible, God told Israel to set up twelve stones from the Jordan river.", "hl": ["twelve", "stones"], "tag": "JOSHUA 4", "gap": 0.4},
+  {"id": "verse", "text": "\"...when your children ask in the future, saying, 'What do you mean by these stones?'\"", "say": "When your children ask in the future, saying, what do you mean by these stones?", "hl": ["children", "stones?'\""], "gap": 1.0},
+  {"id": "try", "text": "So make your own: a prayer stones jar.", "hl": ["prayer", "stones", "jar."], "tag": "TRY THIS", "gap": 0.4},
+  {"id": "s1", "text": "One: find a glass jar and a handful of smooth pebbles.", "hl": ["jar", "pebbles."], "tag": "STEP 1"},
+  {"id": "s2", "text": "Two: when God answers a prayer, write it on a stone and drop it in.", "hl": ["write", "drop"], "tag": "STEP 2"},
+  {"id": "ex", "text": "\"Grandma got better.\" \"I made a new friend.\"", "say": "Grandma got better. I made a new friend.", "hl": ["Grandma", "friend.\""], "gap": 0.6},
+  {"id": "s3", "text": "Three: once a month, tip them out and remember together.", "hl": ["remember", "together."], "tag": "STEP 3", "gap": 0.6},
+  {"id": "why", "text": "Stone by stone, your children will see that God listens.", "hl": ["God", "listens."], "gap": 0.6},
+  {"id": "action", "text": "Start tonight with one stone. What has God already done for your family?", "hl": ["one", "stone."], "tag": "TONIGHT", "gap": 0.6},
+  {"id": "cta", "text": "Pray, and remember together, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "turn", "type": "splash", "offset": 1.0, "gain": 0.4},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "try", "type": "sparkle", "offset": 1.0},
+  {"at": "s1", "type": "pop", "offset": 2.4, "gain": 0.5},
+  {"at": "s2", "type": "drip", "offset": 3.4, "gain": 0.6},
+  {"at": "ex", "type": "drip", "offset": 0.6, "gain": 0.5},
+  {"at": "ex", "type": "drip", "offset": 2.2, "gain": 0.5},
+  {"at": "s3", "type": "drips", "offset": 1.4, "gain": 0.5},
+  {"at": "why", "type": "chime", "offset": 1.4, "gain": 0.6}
+ ]
+}
