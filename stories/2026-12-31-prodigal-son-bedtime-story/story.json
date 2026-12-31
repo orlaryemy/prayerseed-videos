@@ -1,0 +1,35 @@
+{
+ "title": "The Son Who Came Home: A Bedtime Story",
+ "format": "story",
+ "cover": {"kicker": "Bible bedtime story", "lines": ["The son who", "came home"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20261231, "brightAt": "s6"},
+ "neg": ["nothing", "hungry,", "far"],
+ "segments": [
+  {"id": "q", "text": "A bedtime story Jesus told: the son who came home.", "hl": ["Jesus", "home."], "gap": 0.8},
+  {"id": "s1", "text": "Once there was a father who had two sons. He loved them both very much.", "hl": ["loved"], "tag": "LUKE 15"},
+  {"id": "s2", "text": "One day, the younger son said, \"Father, give me my share.\" And he went far away.", "hl": ["far", "away."], "gap": 0.6},
+  {"id": "s3", "text": "He spent all his money, until he had nothing left at all.", "hl": ["nothing"], "gap": 0.5},
+  {"id": "s4", "text": "He got a job feeding pigs. He was so hungry, he wanted to eat the pigs' food.", "hl": ["pigs.", "hungry,"], "gap": 0.6},
+  {"id": "s5", "text": "Then he thought, \"My father's servants have plenty of bread. I'll go home.\"", "hl": ["go", "home.\""], "gap": 0.6},
+  {"id": "s6", "text": "And all that time, his father had been watching the road.", "hl": ["watching", "road."], "tag": "WATCHING", "gap": 0.5},
+  {"id": "verse", "text": "\"While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.\"", "say": "While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him.", "hl": ["saw", "ran,", "kissed"], "tag": "LUKE 15:20", "gap": 0.8},
+  {"id": "s7", "text": "The son said, \"Father, I have sinned. I am no longer worthy to be called your son.\"", "hl": ["sinned."], "gap": 0.5},
+  {"id": "s8", "text": "But his father called for the best robe, a ring, new shoes, and a big party!", "hl": ["robe,", "ring,", "party!"], "gap": 0.4},
+  {"id": "s9", "text": "\"My son was lost, and is found!\"", "say": "My son was lost, and is found!", "hl": ["lost,", "found!\""], "gap": 0.8},
+  {"id": "mean", "text": "God is like that father. However far we go, He's always ready to welcome us home.", "hl": ["God", "home."], "tag": "WHAT IT MEANS", "gap": 0.6},
+  {"id": "pray", "text": "Dear God, thank You that You always love me, and always welcome me home. Amen.", "hl": ["love", "Amen."], "tag": "GOODNIGHT PRAYER", "gap": 1.0},
+  {"id": "parent", "text": "And parent, if your child feels far away tonight: keep watching the road. Keep praying.", "hl": ["watching", "praying."], "gap": 0.8},
+  {"id": "cta", "text": "Pray for your children every day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "s2", "type": "whoosh", "offset": 3.0, "gain": 0.3},
+  {"at": "s3", "type": "drips", "offset": 0.6, "gain": 0.4},
+  {"at": "s6", "type": "wind", "offset": 0.5, "gain": 0.3},
+  {"at": "verse", "type": "heartbeat", "offset": 2.0, "gain": 0.4},
+  {"at": "s8", "type": "sparkle", "offset": 1.4},
+  {"at": "s9", "type": "chime", "offset": 0.5, "gain": 0.6},
+  {"at": "pray", "type": "chime", "offset": 4.0, "gain": 0.5}
+ ]
+}

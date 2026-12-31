@@ -112,10 +112,13 @@
   },
   {
    "id": "prodigal-light",
-   "status": "todo",
+   "status": "done",
    "topic": "For parents of a wandering child: the father in the prodigal son saw him 'while he was still far off' - he had been watching the road.",
    "verse": "Luke 15:20",
-   "category": "story"
+   "category": "story",
+   "date": "2026-12-31",
+   "story": "stories/2026-12-31-prodigal-son-bedtime-story",
+   "slot": "evening"
   },
   {
    "id": "hannah",
