@@ -1,3 +1,4 @@
+- [2026-12-31-prodigal-son-bedtime-story.mp4](videos/2026-12-31-prodigal-son-bedtime-story.mp4) · The Son Who Came Home: A Bedtime Story · [caption](videos/2026-12-31-prodigal-son-bedtime-story.txt)
 - [2026-12-30-prayer-stones-jar.mp4](videos/2026-12-30-prayer-stones-jar.mp4) · Make a Prayer Stones Jar with Your Kids · [caption](videos/2026-12-30-prayer-stones-jar.txt)
 - [2026-12-29-exam-prayer.mp4](videos/2026-12-29-exam-prayer.mp4) · A Prayer for Your Child Before an Exam · [caption](videos/2026-12-29-exam-prayer.txt)
 - [2026-12-28-new-year-blessing.mp4](videos/2026-12-28-new-year-blessing.mp4) · A New Year Blessing to Speak Over Your Child · [caption](videos/2026-12-28-new-year-blessing.txt)
