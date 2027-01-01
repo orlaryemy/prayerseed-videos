@@ -46,6 +46,8 @@ just pile them up. Newest learnings at the top of each section. Date every entry
 - 2026-12-20: Fences and busy props behind characters clutter the frame; keep backgrounds simple.
 
 ## Technical lessons
+- 2027-01-01: buffer_post.py printed 'NOT POSTED: status sending' after its 10-min wait, but the post went out ~2 min later.
+  Before retrying, query the latest Buffer post: if it's 'sending', wait (don't create a duplicate).
 - 2027-01-01: `backpack(x, y)` draws upward from y: put it on the floor (y = FLOOR) beside a child; it can't be 'worn'.
   Seasonal items: an 'after' date that equals today counts; make time-sensitive ones before the event (school return ~5 Jan).
 - 2026-12-31: Bible-land men in robes: any preset + `dress: true` and legs = body colour. Watch background trees and animals
