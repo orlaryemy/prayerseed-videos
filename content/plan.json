@@ -34,12 +34,15 @@
   },
   {
    "id": "back-to-school-jan",
-   "status": "todo",
+   "status": "done",
    "after": "2027-01-01",
    "by": "2027-01-06",
    "topic": "First morning back at school after Christmas: a 30-second doorstep prayer for a nervous child.",
    "verse": "Joshua 1:9",
-   "category": "prayer"
+   "category": "prayer",
+   "date": "2027-01-01",
+   "story": "stories/2027-01-01-back-to-school-prayer",
+   "slot": "evening"
   },
   {
    "id": "too-tired-to-pray",

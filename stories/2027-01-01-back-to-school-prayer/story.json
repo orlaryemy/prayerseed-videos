@@ -1,0 +1,30 @@
+{
+ "title": "A Prayer for Your Child's First Day Back at School",
+ "format": "prayer",
+ "cover": {"kicker": "Back to school prayer", "lines": ["A prayer for the", "first day back"]},
+ "voice": "am_michael",
+ "speed": 0.92,
+ "music": {"seed": 20270101, "brightAt": "p1"},
+ "neg": ["nervous", "tummy"],
+ "segments": [
+  {"id": "q", "text": "A 30-second prayer for your child's first day back at school.", "hl": ["30-second", "first", "back"], "gap": 0.7},
+  {"id": "sc1", "text": "After the Christmas holidays, that first morning can feel big. Butterflies in the tummy. Shoes by the door.", "hl": ["first", "morning"], "tag": "FIRST DAY BACK"},
+  {"id": "sc2", "text": "Before they go, crouch down on the doorstep, and pray this.", "hl": ["doorstep,"], "gap": 0.8},
+  {"id": "p1", "text": "\"Lord, thank You that You go ahead of my child today.", "hl": ["go", "ahead"], "tag": "SAVE THIS PRAYER"},
+  {"id": "p2", "text": "Be with them in the classroom, and on the playground.", "hl": ["classroom,", "playground."]},
+  {"id": "p3", "text": "When they feel nervous, make them brave. When they feel alone, send a kind friend.", "hl": ["brave.", "friend."]},
+  {"id": "p4", "text": "Help them learn, and help them be kind.", "hl": ["learn,", "kind."]},
+  {"id": "p5", "text": "Bring them home happy tonight. In Jesus' name, Amen.\"", "say": "Bring them home happy tonight. In Jesus' name. Amen.", "hl": ["home", "Amen.\""], "gap": 1.0},
+  {"id": "verse", "text": "\"Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.\"", "say": "Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go.", "hl": ["courageous.", "with", "wherever"], "tag": "JOSHUA 1:9", "gap": 1.0},
+  {"id": "action", "text": "Save this for the first morning back. Then send them off with a hug.", "hl": ["Save", "hug."], "tag": "THIS WEEK", "gap": 0.6},
+  {"id": "cta", "text": "A prayer for every school day, with PrayerSeed.", "hl": ["PrayerSeed."]}
+ ],
+ "sfx": [
+  {"at": "sc1", "type": "knock", "offset": 3.5, "gain": 0.3},
+  {"at": "p1", "type": "chime", "offset": 1.0, "gain": 0.6},
+  {"at": "p3", "type": "sparkle", "offset": 3.0},
+  {"at": "p5", "type": "chime", "offset": 2.4, "gain": 0.6},
+  {"at": "verse", "type": "page", "offset": 0.1},
+  {"at": "action", "type": "pop", "offset": 3.0, "gain": 0.4}
+ ]
+}

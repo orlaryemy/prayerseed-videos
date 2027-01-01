@@ -281,6 +281,21 @@ function tag(label, t, y = 120) {
   ctx.restore();
 }
 // Bible verse card: lines appear one by one. t = seconds since start.
+// Full-panel prayer card: kicker lines at the top, then the prayer revealed line by line as each segment starts.
+// L = [[segId, ['line', 'line']], ...]; the last entry is drawn bold (the Amen). bg = [skyTop, skyBottom].
+function prayerPanel(kick, L, T, { bg = ['#14284a', '#2E5A8E'], size = 37, y = 190, h = 880 } = {}) {
+  sky(bg[0], bg[1]); for (const s of STARS) circle(s.x, s.y, s.r, '#fff8e0', 0);
+  glow(540, 560, 700, '#ffe7a8', 0.15);
+  const x = 90, w = 900;
+  rr(x, y, w, h, 34); shape('#fffaf1', 4); rect(x + 46, y + 150, 6, h - 200, BRAND.gold, 0);
+  kick.forEach((k, i) => text(k, 540, y + 62 + i * 40, { size: 30, weight: 700, color: BRAND.goldText, spacing: '4px' }));
+  const lh = Math.round(size * 1.27); let yy = y + 185;
+  L.forEach(([id, lines], k) => {
+    const a = clamp((since(id) + 0.2) / 0.6), nx = L[k + 1], cur = since(id) >= 0 && (!nx || since(nx[0]) < 0), last = k === L.length - 1;
+    lines.forEach((ln, i) => text(ln, 560, yy + i * lh, { size, weight: last ? 700 : 400, family: 'Lora', italic: !last, color: cur ? BRAND.navy : INK, alpha: a }));
+    yy += lines.length * lh + 26;
+  });
+}
 function verseCard(lines, ref, t, { y = 150, w = 860 } = {}) {
   const lh = 66, h = lines.length * lh + 150, x = 540 - w / 2;
   const a = easeOut(t / 0.4); ctx.save(); ctx.globalAlpha *= a;
